@@ -34,7 +34,7 @@
 ** Are my script packs present?
 ** Are all my nuget packages present?
 
-## Won't do - Thought community can do it with script packs.
+## Won't do - Though community can do it with script packs.
 * ASP.NET on IIS?
 * MVC / Web Forms?
 * Create DLLS
