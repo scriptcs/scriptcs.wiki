@@ -11,11 +11,10 @@
 
 ## Acceptance criteria
 1. I don't need to read a manual.
-2. I don't need to install anything other than scriptcs
-3. Very conscise and clear error handling
+2. I don't need to install anything other than scriptcs including the Roslyn CTP
+3. I can see very clearly when things go wrong
 4. I can include other loose scripts.
 5. I can have a nuget package with scripts
-6. I don't need to install anything including RosylnCTP.
 
 ## Roadmap - Priority in [ ]
 * [1] Validate against Packages.config - Only load packages in the config, error if packages are missing. (Glenn)
