@@ -22,7 +22,7 @@
 * [1] Includes  - #Load don't reinvent / be consistent (Filip)
 * [1] Scriptcs API - Allows hosting Scriptcs (Justin)
 * [1] Validate binaries in scripts are present in bin.
-* [1] Team city build. (Please someone grab this!)
+* [1] Team city build. *(Please someone grab this!)*
 * [2] C# interactive window support (Filip)
 * [2] Script packs - 3rd party plugins  (Glenn)
 **  Nuget script pack? Some tag or file that says it's a pack
