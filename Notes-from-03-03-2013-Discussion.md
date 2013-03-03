@@ -20,7 +20,7 @@
 ## Roadmap - Priority in [ ]
 * [1] Validate against Packages.config - Only load packages in the config, error if packages are missing. (Glenn)
 * [1] Includes  - #Load don't reinvent / be consistent (Filip)
-* [1] Scriptcs API - ALlows hosting Scriptcs (Justin)
+* [1] Scriptcs API - Allows hosting Scriptcs (Justin)
 * [1] Validate binaries in scripts are present in bin.
 * [2] C# interactive window support (Filip)
 * [2] Script packs - 3rd party plugins  (Glenn)
