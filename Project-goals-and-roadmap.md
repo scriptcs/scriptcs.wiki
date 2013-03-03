@@ -31,9 +31,6 @@
 * [2] Export to exe
 * [2] Export to VS Project
 * [2] Sublime Text Plugin
-* [2] Syntax tree validation
-** Are my script packs present?
-** Are all my nuget packages present?
 
 ## Won't do - Though community can do it with script packs.
 * ASP.NET on IIS?
