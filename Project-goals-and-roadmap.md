@@ -17,19 +17,16 @@
 5. I can have a nuget package with scripts
 
 ## Roadmap - Priority in [ ]
-* [1] Validate against Packages.config - Only load packages in the config, error if packages are missing. (Glenn)
-* [1] Includes  - #Load don't reinvent / be consistent (Filip)
-* [1] Scriptcs API - Allows hosting Scriptcs (Justin)
-* [1] Validate binaries in scripts are present in bin.
-* [1] Team city build. **(Please someone grab this!)**
+* [1] Validate against Packages.config - Only load packages in the config, error if packages are missing. (Filip) [[DONE]]
+* [1] Includes  - #Load don't reinvent / be consistent (Filip) [[DONE]]
+* [1] Scriptcs API - Allows hosting Scriptcs (Justin) [[DONE]]
+* [1] Validate binaries in scripts are present in bin. 
+* [1] Team city build. [[IN PROGRESS]]
 * [2] C# interactive window support (Filip)
-* [2] Script packs - 3rd party plugins  (Glenn)
-**  Nuget script pack? Some tag or file that says it's a pack
-**  Script nuget package binding - I can have a nuget with scripts
-**  Host object contains property per script packs
+* [2] Script packs - 3rd party plugins  (Glenn) [[DONE]]
 * [2] Export to exe
 * [2] Export to VS Project
-* [2] Sublime Text Plugin
+* [2] Sublime Text Plugin [[DONE]]
 
 ## Won't do - Though community can do it with script packs.
 * ASP.NET on IIS?
