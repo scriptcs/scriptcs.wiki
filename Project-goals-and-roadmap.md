@@ -5,6 +5,7 @@
 
 ## Use cases
 * Prototype quickly
+* Build simple apps
 * Write automation scripts i.e. like Ruby/Node
 * Initialization like startup/bootstrapping type of things.
 * Extensions / Extending an app with Script
