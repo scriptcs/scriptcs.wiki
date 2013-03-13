@@ -21,7 +21,7 @@
 * [1] Includes  - #Load don't reinvent / be consistent (Filip) [[DONE]]
 * [1] Scriptcs API - Allows hosting Scriptcs (Justin) [[DONE]]
 * [1] Validate binaries in scripts are present in bin. 
-* [1] Team city build. [[IN PROGRESS]]
+* [1] Team city build. [[DONE]]
 * [2] C# interactive window support (Filip)
 * [2] Script packs - 3rd party plugins  (Glenn) [[DONE]]
 * [2] Export to exe
