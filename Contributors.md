@@ -1,0 +1,16 @@
+We would like to say big thanks to all the contributors to `scriptcs`!
+
+ - Paul Shmakov ([paul-sh](https://github.com/paul-sh))
+ - Kristian Hellang ([khellang](https://github.com/khellang))
+ - Matt Wrock ([mwrock](https://github.com/mwrock))
+ - Damian Schenkelman ([dschenkelman](https://github.com/dschenkelman))
+ - Nick Berardi ([nberardi](https://github.com/nberardi))
+ - Brandon Stirnaman ([stirno](https://github.com/stirno))
+ - Lodewijk Sioen ([Lodewijk-S](https://github.com/Lodewijk-S))
+ - Andreas Håkansson ([thecodejunkie](https://github.com/thecodejunkie))
+ - John Nelson ([johncoder](https://github.com/johncoder))
+ - Victor Grigoriu ([vgrigoriu](https://github.com/vgrigoriu))
+ - David Pendray ([dpen2000](https://github.com/dpen2000))
+ - Alexander Nyquist ([alexandernyquist](https://github.com/alexandernyquist))
+ - Jonas Follesø ([follesoe](https://github.com/follesoe))
+ - Khalid Abuhakmeh ([khalidabuhakmeh](https://github.com/khalidabuhakmeh))
