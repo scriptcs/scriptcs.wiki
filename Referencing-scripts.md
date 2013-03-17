@@ -29,7 +29,7 @@ Here is an example:
 	Console.WriteLine("listening on {0}", port);
 	Console.ReadKey();
 
-This allows you to split your script into smaller maintainable bits or simply place common classes into separate CSX file and even reuse between different applications. 
+This allows you to split your script into smaller maintainable bits or simply place common classes into separate CSX file (and even reuse between different applications). The principles here are exactly the same as including JavaScript files in JS applications.
 
 ## Usage 
 
