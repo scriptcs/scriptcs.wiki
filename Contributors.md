@@ -1,5 +1,6 @@
 We would like to say big thanks to all the contributors to `scriptcs`!
 
+ - Paul Stovell ([PaulStovell](https://github.com/PaulStovell))
  - Paul Shmakov ([paul-sh](https://github.com/paul-sh))
  - Kristian Hellang ([khellang](https://github.com/khellang))
  - Matt Wrock ([mwrock](https://github.com/mwrock))
