@@ -15,3 +15,4 @@ We would like to say big thanks to all the contributors to `scriptcs`!
  - Alexander Nyquist ([alexandernyquist](https://github.com/alexandernyquist))
  - Jonas Follesø ([follesoe](https://github.com/follesoe))
  - Khalid Abuhakmeh ([khalidabuhakmeh](https://github.com/khalidabuhakmeh))
+ - Danielle Boldt ([Codatrix](https://github.com/Codatrix))
