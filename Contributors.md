@@ -16,3 +16,4 @@ We would like to say big thanks to all the contributors to `scriptcs`!
  - Jonas Follesø ([follesoe](https://github.com/follesoe))
  - Khalid Abuhakmeh ([khalidabuhakmeh](https://github.com/khalidabuhakmeh))
  - Danielle Boldt ([Codatrix](https://github.com/Codatrix))
+ - Denis Mentey ([denis-mentey](https://github.com/denis-mentey))
