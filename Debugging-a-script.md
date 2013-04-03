@@ -1,4 +1,4 @@
-# scriptcs Debugging overview
+# Debugging a script
 
 This document explains the steps required to debug *.csx files with scriptcs. This document also goes over the limitations of the current debugging approach and the reasons for those limitations.
 
