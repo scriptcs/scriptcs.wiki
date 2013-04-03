@@ -4,8 +4,8 @@ Welcome to the scriptcs wiki!
 
 - [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
 - Using scriptcs
-	- [From the CLI](https://github.com/scriptcs/scriptcs/wiki/From-the-CLI)
-	- [From code](https://github.com/scriptcs/scriptcs/wiki/From-code)
+	- [From the CLI](https://github.com/scriptcs/scriptcs/wiki/Using-scriptcs-from-the-CLI)
+	- [From code](https://github.com/scriptcs/scriptcs/wiki/Using-scriptcs-from-code)
 - [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
 - [Script Packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs)
 
