@@ -1,1 +1,1 @@
-Moved here: https://github.com/scriptcs/scriptcs/wiki/Project-goals-and-roadmap
+Moved here: [[Roadmap]]
