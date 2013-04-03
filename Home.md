@@ -11,5 +11,5 @@ Welcome to the scriptcs wiki!
 
 ## scriptcs project
 
-* [Project Goals and Roadmap](https://github.com/scriptcs/scriptcs/wiki/Roadmap)
+* [Project Goals and Roadmap](https://github.com/scriptcs/scriptcs/wiki/Goals-and-Roadmap)
 * [List of scriptcs contributors](https://github.com/scriptcs/scriptcs/wiki/Contributors)
