@@ -2,14 +2,14 @@ Welcome to the scriptcs wiki!
 
 ## Table of Contents
 
-* [Debugging C# Scripts](https://github.com/scriptcs/scriptcs/wiki/Debugging-C%23-Scripts)
-* [Referencing scriptcs with #load](https://github.com/scriptcs/scriptcs/wiki/Referencing-scripts)
+- [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
+- Using scriptcs
+	- [From the CLI](https://github.com/scriptcs/scriptcs/wiki/From-the-CLI)
+	- [From code](https://github.com/scriptcs/scriptcs/wiki/From-code)
+- [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
+- [Script Packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs)
 
-## Scriptcs project
+## scriptcs project
 
-* [Notes from 03 03 2013 Disucssion](https://github.com/scriptcs/scriptcs/wiki/Notes-from-03-03-2013-Discussion)
-* [Project Goals and Roadmap](https://github.com/scriptcs/scriptcs/wiki/Project-goals-and-roadmap)
-
-## Contributors
-
- * [List of scriptcs contributors](https://github.com/scriptcs/scriptcs/wiki/Contributors)
+* [Project Goals and Roadmap](https://github.com/scriptcs/scriptcs/wiki/Roadmap)
+* [List of scriptcs contributors](https://github.com/scriptcs/scriptcs/wiki/Contributors)
