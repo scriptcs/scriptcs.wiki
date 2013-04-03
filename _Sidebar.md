@@ -12,5 +12,5 @@
 
 ***
 
-- [[Roadmap and Goals]]
+- [[Goals and Roadmap]]
 - [[Contributors]]
