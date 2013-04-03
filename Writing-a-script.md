@@ -66,6 +66,7 @@ This allows you to use yours or third-party compiled .NET assemblies within your
 ### Usage
 
 * you can reference assemblies by writing `#r <name>` and then import the namespace by writing a using-statement.
-* System, System.Core, System.Data, System.Data.DataSetExtensions, System.Xml, System.Xml.Linq assemblies are referenced by default.
+* `System`, `System.Core`, `System.Data`, `System.Data.DataSetExtensions`, `System.Xml`, `System.Xml.Linq` assemblies are referenced by default.
+* `System`, `System.Collections.Generic`, `System.Linq`, `System.Text`, `System.Threading.Tasks` namespaces are referenced by default - explicit `using` statements for this namespaced aren't needed.
 
 `#r` is not a `scriptcs` invention, but rather a C# REPL standard. As a consequence of this, if you have Roslyn CTP installed and you use C# Interactive Window, you can copy paste you CSX file there and the `#r` directive will be correctly recognized.
