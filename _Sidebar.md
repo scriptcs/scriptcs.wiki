@@ -5,13 +5,12 @@
 ***
 
 - [[Writing a script]]
-- Using scriptcs
-	- [[From the CLI]]
-	- [[From code]]
+- [[Using scriptcs from the CLI]]
+- [[Using scriptcs from code]]
 - [[Debugging a script]]
 - [[Script Packs]]
 
 ***
 
-- [[Roadmap]]
+- [[Roadmap and Goals]]
 - [[Contributors]]
