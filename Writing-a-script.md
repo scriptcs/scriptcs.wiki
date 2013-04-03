@@ -42,3 +42,30 @@ This allows you to split your script into smaller maintainable bits or simply pl
 * `#load` accepts both relative and absolute paths.
 
 `#load` is not a `scriptcs` invention, but rather a C# REPL standard. As a consequence of this, if you have Roslyn CTP installed and you use C# Interactive Window, you can copy paste you CSX file there and the `#load` directive will be correctly recognized.
+
+## Referencing assemblies
+
+You can reference other assemblies from your CSX script by using a `#r` directive.
+
+Here is an example:
+
+```csharp
+	#load "setup.csx"
+	#r "nunit.core.dll"
+	#r "nunit.core.interfaces.dll"
+
+	var path = "MyUnitTests.dll";
+	var runner = TestSetup.GetRunner(new[] {path});
+	var result = runner.Run(new ConsoleListener(msg => Console.WriteLine(msg)), TestFilter.Empty, true, 	LoggingThreshold.All);
+
+	Console.ReadKey();
+```
+
+This allows you to use yours or third-party compiled .NET assemblies within your script. 
+
+### Usage
+
+* you can reference assemblies by writing `#r <name>` and then import the namespace by writing a using-statement.
+* System, System.Core, System.Data, System.Data.DataSetExtensions, System.Xml, System.Xml.Linq assemblies are referenced by default.
+
+`#r` is not a `scriptcs` invention, but rather a C# REPL standard. As a consequence of this, if you have Roslyn CTP installed and you use C# Interactive Window, you can copy paste you CSX file there and the `#r` directive will be correctly recognized.
