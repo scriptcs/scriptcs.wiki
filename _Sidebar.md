@@ -8,7 +8,7 @@
 - [[Using scriptcs from the CLI]]
 - [[Using scriptcs from code]]
 - [[Debugging a script]]
-- [[Script Packs]]
+- [[Script Packs master list]]
 
 ***
 
