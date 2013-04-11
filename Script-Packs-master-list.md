@@ -1,0 +1,33 @@
+# Script Packs master list
+
+This is a list of currently available script packs for scriptcs.
+
+### ScriptCs.Wpf
+WPF Script Pack for scriptcs by [khellang](https://github.com/khellang)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.Wpf/)
+ - [Project site](https://github.com/khellang/scriptcs-wpf)
+
+   `Install-Package ScriptCs.Wpf`
+
+### ScriptCs.Nest
+ScriptCs package for NEST by [Mpdreamz](https://github.com/Mpdreamz)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.Nest/)
+ - [Project site](https://github.com/Mpdreamz/scriptcs-nest)
+
+   `Install-Package ScriptCs.Nest`
+
+### ScriptCs.WebApi
+Script pack for Web Api by [gblock](https://github.com/gblock)
+
+ - Nuget not yet available
+ - [Project site](https://github.com/scriptcs/scriptcs-webapi)
+
+### ScriptCs.SimpleWeb
+Simple.Web pack for ScriptCs by [ianbattersby](https://github.com/ianbattersby)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.SimpleWeb/)
+ - [Project site](https://github.com/ianbattersby/scriptcs-simpleweb)
+
+   `Install-Package ScriptCs.SimpleWeb`
