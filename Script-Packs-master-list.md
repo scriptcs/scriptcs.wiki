@@ -31,3 +31,11 @@ Simple.Web pack for ScriptCs by [ianbattersby](https://github.com/ianbattersby)
  - [Project site](https://github.com/ianbattersby/scriptcs-simpleweb)
 
    `Install-Package ScriptCs.SimpleWeb`
+
+### ScriptCs.ServiceStack
+ServiceStack Script Pack for scriptcs by [khellang](https://github.com/khellang)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.ServiceStack/)
+ - [Project site](https://github.com/khellang/scriptcs-servicestack)
+
+    `Install-Package ScriptCs.ServiceStack`
