@@ -39,3 +39,11 @@ ServiceStack Script Pack for scriptcs by [khellang](https://github.com/khellang)
  - [Project site](https://github.com/khellang/scriptcs-servicestack)
 
     `Install-Package ScriptCs.ServiceStack`
+
+### ScriptCs.NUnit
+NUnit script pack for scriptcs by [filipw](https://github.com/filipw)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.NUnit/)
+ - [Project site](https://github.com/filipw/ScriptCs.NUnit)
+
+    `Install-Package ScriptCs.NUnit`
