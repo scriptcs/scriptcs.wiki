@@ -21,8 +21,10 @@ ScriptCs package for NEST by [Mpdreamz](https://github.com/Mpdreamz)
 ### ScriptCs.WebApi
 Script pack for Web Api by [gblock](https://github.com/gblock)
 
- - Nuget not yet available
+ - [Nuget link](http://nuget.org/packages/ScriptCs.WebApi/)
  - [Project site](https://github.com/scriptcs/scriptcs-webapi)
+
+   `Install-Package ScriptCs.WebApi`
 
 ### ScriptCs.SimpleWeb
 Simple.Web pack for ScriptCs by [ianbattersby](https://github.com/ianbattersby)
