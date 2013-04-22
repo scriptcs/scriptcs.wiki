@@ -45,7 +45,10 @@ This allows you to split your script into smaller maintainable bits or simply pl
 
 ## Referencing assemblies
 
-You can reference other assemblies from your CSX script by using a `#r` directive.
+**Important**: If you used [scriptcs -install or scriptcs -restore](https://github.com/scriptcs/scriptcs/wiki/Package-installation) to install packages from Nuget, all relevant assemblies will be available in the script context without having to explicitly reference anything.
+
+You can reference other (loose) assemblies from your CSX script by using a `#r` directive.
+In order for the assembly to be allowed to be used in the CSX file, it needs to be copied into the **bin folder** relative to the script path or be present in the **GAC**.
 
 Here is an example:
 
