@@ -5,8 +5,7 @@
 ***
 
 - [[Writing a script]]
-- [[Using scriptcs from the CLI]]
-- [[Using scriptcs from code]]
+- [[Package installation]]
 - [[Debugging a script]]
 - [[Script Packs master list]]
 
