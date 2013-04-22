@@ -4,8 +4,8 @@
 
 ***
 
-- [[Writing a script]]
 - [[Package installation]]
+- [[Writing a script]]
 - [[Debugging a script]]
 - [[Script Packs master list]]
 

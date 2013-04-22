@@ -2,9 +2,9 @@ Welcome to the scriptcs wiki!
 
 ## Table of Contents
 
-- [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
 - Using scriptcs
 	- [Package installation](https://github.com/scriptcs/scriptcs/wiki/Package-installation)
+	- [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
 	- [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
 - Script Packs
        - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
