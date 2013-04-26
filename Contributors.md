@@ -18,3 +18,4 @@ We would like to say big thanks to all the contributors to `scriptcs`!
  - Danielle Boldt ([Codatrix](https://github.com/Codatrix))
  - Denis Mentey ([denis-mentey](https://github.com/denis-mentey))
  - Ian Battersby ([ianbattersby](https://github.com/ianbattersby))
+ - Kevin Trethewey ([KevinT](https://github.com/KevinT))
