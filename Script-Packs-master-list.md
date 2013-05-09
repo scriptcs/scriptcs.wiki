@@ -42,6 +42,14 @@ ServiceStack Script Pack for scriptcs by [khellang](https://github.com/khellang)
 
     `Install-Package ScriptCs.ServiceStack`
 
+### ScriptCs.Nancy
+[Nancy](http://nancyfx.org/) Script Pack for scriptcs by [adamralph](https://github.com/adamralph)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.Nancy/)
+ - [Project site](https://github.com/adamralph/scriptcs-nancy)
+
+    `Install-Package ScriptCs.Nancy`
+
 ### ScriptCs.NUnit
 NUnit script pack for scriptcs by [filipw](https://github.com/filipw)
 
