@@ -2,13 +2,13 @@
 
 This is a list of currently available script packs for scriptcs.
 
-### ScriptCs.Wpf
-WPF Script Pack for scriptcs by [khellang](https://github.com/khellang)
+### ScriptCs.Nancy
+NancyFx Script Pack by [adamralph](https://github.com/adamralph)
 
- - [Nuget link](http://nuget.org/packages/ScriptCs.Wpf/)
- - [Project site](https://github.com/khellang/scriptcs-wpf)
+ - [Nuget link](https://nuget.org/packages/ScriptCs.Nancy/)
+ - [Project site](https://github.com/adamralph/scriptcs-nancy)
 
-   `Install-Package ScriptCs.Wpf`
+   `Install-Package ScriptCs.Nancy`
 
 ### ScriptCs.Nest
 ScriptCs package for NEST by [Mpdreamz](https://github.com/Mpdreamz)
@@ -18,21 +18,13 @@ ScriptCs package for NEST by [Mpdreamz](https://github.com/Mpdreamz)
 
    `Install-Package ScriptCs.Nest`
 
-### ScriptCs.WebApi
-Script pack for Web Api by [gblock](https://github.com/gblock)
+### ScriptCs.NUnit
+NUnit script pack for scriptcs by [filipw](https://github.com/filipw)
 
- - [Nuget link](http://nuget.org/packages/ScriptCs.WebApi/)
- - [Project site](https://github.com/scriptcs/scriptcs-webapi)
+ - [Nuget link](http://nuget.org/packages/ScriptCs.NUnit/)
+ - [Project site](https://github.com/filipw/ScriptCs.NUnit)
 
-   `Install-Package ScriptCs.WebApi`
-
-### ScriptCs.SimpleWeb
-Simple.Web pack for ScriptCs by [ianbattersby](https://github.com/ianbattersby)
-
- - [Nuget link](http://nuget.org/packages/ScriptCs.SimpleWeb/)
- - [Project site](https://github.com/ianbattersby/scriptcs-simpleweb)
-
-   `Install-Package ScriptCs.SimpleWeb`
+    `Install-Package ScriptCs.NUnit`
 
 ### ScriptCs.ServiceStack
 ServiceStack Script Pack for scriptcs by [khellang](https://github.com/khellang)
@@ -42,18 +34,26 @@ ServiceStack Script Pack for scriptcs by [khellang](https://github.com/khellang)
 
     `Install-Package ScriptCs.ServiceStack`
 
-### ScriptCs.Nancy
-[Nancy](http://nancyfx.org/) Script Pack for scriptcs by [adamralph](https://github.com/adamralph)
+### ScriptCs.SimpleWeb
+Simple.Web pack for ScriptCs by [ianbattersby](https://github.com/ianbattersby)
 
- - [Nuget link](http://nuget.org/packages/ScriptCs.Nancy/)
- - [Project site](https://github.com/adamralph/scriptcs-nancy)
+ - [Nuget link](http://nuget.org/packages/ScriptCs.SimpleWeb/)
+ - [Project site](https://github.com/ianbattersby/scriptcs-simpleweb)
 
-    `Install-Package ScriptCs.Nancy`
+   `Install-Package ScriptCs.SimpleWeb`
 
-### ScriptCs.NUnit
-NUnit script pack for scriptcs by [filipw](https://github.com/filipw)
+### ScriptCs.WebApi
+Script pack for Web Api by [gblock](https://github.com/gblock)
 
- - [Nuget link](http://nuget.org/packages/ScriptCs.NUnit/)
- - [Project site](https://github.com/filipw/ScriptCs.NUnit)
+ - [Nuget link](http://nuget.org/packages/ScriptCs.WebApi/)
+ - [Project site](https://github.com/scriptcs/scriptcs-webapi)
 
-    `Install-Package ScriptCs.NUnit`
+   `Install-Package ScriptCs.WebApi`
+
+### ScriptCs.Wpf
+WPF Script Pack for scriptcs by [khellang](https://github.com/khellang)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.Wpf/)
+ - [Project site](https://github.com/khellang/scriptcs-wpf)
+
+   `Install-Package ScriptCs.Wpf`
