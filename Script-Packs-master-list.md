@@ -2,6 +2,12 @@
 
 This is a list of currently available script packs for scriptcs.
 
+### ScriptCs.ClrMD
+A ClrMD Script Pack by [drub0y](https://github.com/drub0y)/[hacked.brain](https://github.com/hackedbrain)
+
+ - Nuget link _...coming soon..._
+ - [Project site](https://github.com/hackedbrain/scriptcs.clrmd)
+
 ### ScriptCs.Nancy
 NancyFx Script Pack by [adamralph](https://github.com/adamralph)
 
@@ -57,3 +63,4 @@ WPF Script Pack for scriptcs by [khellang](https://github.com/khellang)
  - [Project site](https://github.com/khellang/scriptcs-wpf)
 
    `Install-Package ScriptCs.Wpf`
+
