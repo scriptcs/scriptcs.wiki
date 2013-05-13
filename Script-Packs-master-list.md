@@ -3,7 +3,7 @@
 This is a list of currently available script packs for scriptcs.
 
 ### ScriptCs.ClrDiagnostics
-A ClrMD Script Pack by [pwalat](https://github.com/pwalat)
+ScriptCS script pack that allows for interactive managed process diagnostics under REPL. Uses CLR Memory Diagnostics (ClrMD) library. By [pwalat](https://github.com/pwalat)
 
  - [Nuget link](https://nuget.org/packages/ScriptCs.ClrDiagnostics/)
  - [Project site](https://github.com/pwalat/ScriptCs.ClrDiagnostics)
