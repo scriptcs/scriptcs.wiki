@@ -29,7 +29,7 @@ The `install` command will also create a `packages.config` file if you don't hav
 
 		scriptcs -install
 
-	As a result, all packages specified in the `packages.config', including all dependencies, will be downloaded and copied to the `bin` folder. 
+	As a result, all packages specified in the `packages.config`, including all dependencies, will be downloaded and copied to the `bin` folder. 
 
 At this point, you might ask which package feeds will `scriptcs -install` use? 
 
