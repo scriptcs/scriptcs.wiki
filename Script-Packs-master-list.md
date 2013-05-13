@@ -10,6 +10,14 @@ ScriptCS script pack that allows for interactive managed process diagnostics und
 
    `scriptcs -install ScriptCs.ClrDiagnostics`
 
+### ScriptCs.AzureMobileServices
+Script pack for accessing Azure Mobile Services. By [filipw](https://github.com/filipw)
+
+ - [Nuget link](https://nuget.org/packages/ScriptCs.AzureMobileServices/)
+ - [Project site](https://github.com/filipw/ScriptCs.AzureMobileServices)
+
+   `scriptcs -install ScriptCs.AzureMobileServices`
+
 ### ScriptCs.ClrMD
 A ClrMD Script Pack by [drub0y](https://github.com/drub0y)/[hacked.brain](https://github.com/hackedbrain)
 
