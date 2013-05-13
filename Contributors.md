@@ -19,3 +19,4 @@ We would like to say big thanks to all the contributors to `scriptcs`!
  - Denis Mentey ([denis-mentey](https://github.com/denis-mentey))
  - Ian Battersby ([ianbattersby](https://github.com/ianbattersby))
  - Kevin Trethewey ([KevinT](https://github.com/KevinT))
+ - Adam Ralph ([adamralph](https://github.com/adamralph))
