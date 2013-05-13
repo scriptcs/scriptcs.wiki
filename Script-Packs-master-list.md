@@ -2,6 +2,14 @@
 
 This is a list of currently available script packs for scriptcs.
 
+### ScriptCs.ClrDiagnostics
+A ClrMD Script Pack by [pwalat](https://github.com/pwalat)
+
+ - [Nuget link](https://nuget.org/packages/ScriptCs.ClrDiagnostics/)
+ - [Project site](https://github.com/pwalat/ScriptCs.ClrDiagnostics)
+
+   `scriptcs -install ScriptCs.ClrDiagnostics`
+
 ### ScriptCs.ClrMD
 A ClrMD Script Pack by [drub0y](https://github.com/drub0y)/[hacked.brain](https://github.com/hackedbrain)
 
@@ -63,4 +71,3 @@ WPF Script Pack for scriptcs by [khellang](https://github.com/khellang)
  - [Project site](https://github.com/khellang/scriptcs-wpf)
 
    `Install-Package ScriptCs.Wpf`
-
