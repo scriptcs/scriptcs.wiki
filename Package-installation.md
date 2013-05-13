@@ -68,13 +68,13 @@ Finally, you can also just copy packages from somewhere (i.e. another project) i
 
 In that case you just need to call 
 
-	`scriptcs -restore` 
+	scriptcs -restore
 
 to copy the relevant DLLs to the `bin` folder. 
 
 You can also chain the `restore` command with the script execution, i.e.:
 
-	`scriptcs {myscript.csx} -restore
+	scriptcs {myscript.csx} -restore
 
 This will first copy the DLLs, and then execute the script.
 
