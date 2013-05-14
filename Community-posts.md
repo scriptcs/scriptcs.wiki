@@ -2,6 +2,8 @@
 
 * [Getting started with scriptcs] (http://scottksmith.com/blog/2013/05/08/getting-started-with-scriptcs/) - Scott Smith walks you through the basics.
 
+* [Deeper Dive into ScriptCS] (http://scottksmith.com/blog/2013/05/14/deeper-dive-into-scriptcs/) - Scott Smith dives deeper into REPL, Script Packs, and more.
+
 * [Project-less scripted C# with ScriptCS and Roslyn]  (http://www.hanselman.com/blog/ProjectlessScriptedCWithScriptCSAndRoslyn.aspx) - Scott Hanselman gives a full overview of scriptcs.
 
 * [ScriptCS: Turning C# in to a Scripting Language] (http://www.infoq.com/news/2013/04/ScriptCS) - Abel Avram describes what it is and the goals for the project.
@@ -21,6 +23,5 @@
 * [Building a scriptcs Script Pack] (http://blog.martindoms.com/2013/05/14/building-scriptcs-script-pack) - Martin Doms gives an excellent explanation on how to build script packs.
 
 * [scriptcs and using Azure Mobile Services from your scripts] (http://www.strathweb.com/2013/05/scriptcs-and-using-azure-mobile-services-from-your-scripts/) - Filip posts on a new script pack which allows you to use Azure Mobile Services from within your scripts
-
 
 
