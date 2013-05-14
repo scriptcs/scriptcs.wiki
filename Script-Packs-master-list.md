@@ -24,6 +24,14 @@ A ClrMD Script Pack by [drub0y](https://github.com/drub0y)/[hacked.brain](https:
  - Nuget link _...coming soon..._
  - [Project site](https://github.com/hackedbrain/scriptcs.clrmd)
 
+### ScriptCs.Coderbits
+Script pack for querying the coderbits profile API. By [Scott Smith](https://github.com/scottksmith95)
+
+ - [Nuget link](https://nuget.org/packages/ScriptCs.Coderbits)
+ - [Project site](https://github.com/scottksmith95/ScriptCs.Coderbits)
+
+   `scriptcs -install ScriptCs.Coderbits`
+
 ### ScriptCs.Nancy
 NancyFx Script Pack by [adamralph](https://github.com/adamralph)
 
