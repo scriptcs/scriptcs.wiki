@@ -7,7 +7,9 @@ Welcome to the scriptcs wiki!
 	- [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
 	- [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
 - Script Packs
-       - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
+        - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
+- Community
+        - [List of community blog posts](https://github.com/scriptcs/scriptcs/wiki/Community-posts)
 
 ## scriptcs project
 

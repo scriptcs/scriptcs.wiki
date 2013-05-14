@@ -8,6 +8,7 @@
 - [[Writing a script]]
 - [[Debugging a script]]
 - [[Script Packs master list]]
+- [[Community posts]]
 
 ***
 
