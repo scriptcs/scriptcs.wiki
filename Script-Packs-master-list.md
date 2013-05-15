@@ -25,7 +25,7 @@ A ClrMD Script Pack by [drub0y](https://github.com/drub0y)/[hacked.brain](https:
  - [Project site](https://github.com/hackedbrain/scriptcs.clrmd)
 
 ### ScriptCs.Coderbits
-Script pack for querying the coderbits profile API. By [Scott Smith](https://github.com/scottksmith95)
+Script pack for querying the coderbits profile API by [Scott Smith](https://github.com/scottksmith95)
 
  - [Nuget link](https://nuget.org/packages/ScriptCs.Coderbits)
  - [Project site](https://github.com/scottksmith95/ScriptCs.Coderbits)
@@ -55,6 +55,11 @@ NUnit script pack for scriptcs by [filipw](https://github.com/filipw)
  - [Project site](https://github.com/filipw/ScriptCs.NUnit)
 
     `Install-Package ScriptCs.NUnit`
+
+### ScriptCs.ScriptPackBoilerplate
+A template for building ScriptCS script packs by [Scott Smith](https://github.com/scottksmith95)
+
+ - [Project site](https://github.com/scottksmith95/ScriptCs.ScriptPackBoilerplate)
 
 ### ScriptCs.ServiceStack
 ServiceStack Script Pack for scriptcs by [khellang](https://github.com/khellang)
