@@ -8,6 +8,7 @@ Welcome to the scriptcs wiki!
 	- [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
 - Script Packs
        - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
+       - [Authoring script packs](https://github.com/scriptcs/scriptcs/wiki/Authoring-script-packs)
 - Community
        - [List of community blog posts](https://github.com/scriptcs/scriptcs/wiki/Community-posts)
 
