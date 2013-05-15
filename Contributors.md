@@ -20,3 +20,4 @@ We would like to say big thanks to all the contributors to `scriptcs`!
  - Ian Battersby ([ianbattersby](https://github.com/ianbattersby))
  - Kevin Trethewey ([KevinT](https://github.com/KevinT))
  - Adam Ralph ([adamralph](https://github.com/adamralph))
+ - Patrik Svensson ([patriksvensson](https://github.com/patriksvensson))
