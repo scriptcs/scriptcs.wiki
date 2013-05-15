@@ -20,8 +20,9 @@
 
 ## Script packs
 
+* [Scripting ease with Script Packs] (http://codebetter.com/glennblock/2013/05/14/scripting-ease-with-script-packs/) - Glenn talks about WHY of Script packs and gives examples of the benefits they provide.
+
 * [Building a scriptcs Script Pack] (http://blog.martindoms.com/2013/05/14/building-scriptcs-script-pack) - Martin Doms gives an excellent explanation on how to build script packs.
 
 * [scriptcs and using Azure Mobile Services from your scripts] (http://www.strathweb.com/2013/05/scriptcs-and-using-azure-mobile-services-from-your-scripts/) - Filip posts on a new script pack which allows you to use Azure Mobile Services from within your scripts
-
 
