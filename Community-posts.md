@@ -1,6 +1,6 @@
 ## General
 
-* [Getting started with scriptcs] (http://scottksmith.com/blog/2013/05/08/getting-started-with-scriptcs/) - Scott Smith walks you through the basics.
+* [Getting started with ScriptCS] (http://scottksmith.com/blog/2013/05/08/getting-started-with-scriptcs/) - Scott Smith walks you through the basics.
 
 * [Deeper Dive into ScriptCS] (http://scottksmith.com/blog/2013/05/14/deeper-dive-into-scriptcs/) - Scott Smith dives deeper into REPL, Script Packs, and more.
 
