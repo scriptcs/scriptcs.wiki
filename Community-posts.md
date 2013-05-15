@@ -8,6 +8,8 @@
 
 * [ScriptCS: Turning C# in to a Scripting Language] (http://www.infoq.com/news/2013/04/ScriptCS) - Abel Avram describes what it is and the goals for the project.
 
+* [ScriptCS or PowerShell: Part 1](http://www.beefycode.com/post/ScriptCS-or-PowerShell-part-1.aspx) - Jim Christopher shows off a PowerShell module he wrote that allows you to invoke scriptcs from PowerShell.
+
 ## Automation
 
 * [Using scriptcs to solve simple scripting problems] (http://iamnotmyself.com/2013/04/24/using-scriptcs-to-solve-simple-scripting-problems/) - Bobby Johnson blogs on using scriptcs for simple file automation tasks.
@@ -25,4 +27,3 @@
 * [Building a scriptcs Script Pack] (http://blog.martindoms.com/2013/05/14/building-scriptcs-script-pack) - Martin Doms gives an excellent explanation on how to build script packs.
 
 * [scriptcs and using Azure Mobile Services from your scripts] (http://www.strathweb.com/2013/05/scriptcs-and-using-azure-mobile-services-from-your-scripts/) - Filip posts on a new script pack which allows you to use Azure Mobile Services from within your scripts
-
