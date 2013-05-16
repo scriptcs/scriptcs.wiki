@@ -2,14 +2,6 @@
 
 This is a list of currently available script packs for scriptcs.
 
-### ScriptCs.ClrDiagnostics
-ScriptCS script pack that allows for interactive managed process diagnostics under REPL. Uses CLR Memory Diagnostics (ClrMD) library. By [pwalat](https://github.com/pwalat)
-
- - [Nuget link](https://nuget.org/packages/ScriptCs.ClrDiagnostics/)
- - [Project site](https://github.com/pwalat/ScriptCs.ClrDiagnostics)
-
-   `scriptcs -install ScriptCs.ClrDiagnostics`
-
 ### ScriptCs.AzureMobileServices
 Script pack for accessing Azure Mobile Services. By [filipw](https://github.com/filipw)
 
@@ -18,11 +10,21 @@ Script pack for accessing Azure Mobile Services. By [filipw](https://github.com/
 
    `scriptcs -install ScriptCs.AzureMobileServices`
 
+### ScriptCs.ClrDiagnostics
+ScriptCS script pack that allows for interactive managed process diagnostics under REPL. Uses CLR Memory Diagnostics (ClrMD) library. By [pwalat](https://github.com/pwalat)
+
+ - [Nuget link](https://nuget.org/packages/ScriptCs.ClrDiagnostics/)
+ - [Project site](https://github.com/pwalat/ScriptCs.ClrDiagnostics)
+
+   `scriptcs -install ScriptCs.ClrDiagnostics`
+
 ### ScriptCs.ClrMD
 A ClrMD Script Pack by [drub0y](https://github.com/drub0y)/[hacked.brain](https://github.com/hackedbrain)
 
- - Nuget link _...coming soon..._
+ - [Nuget link](https://nuget.org/packages/ScriptCs.ClrMd)
  - [Project site](https://github.com/hackedbrain/scriptcs.clrmd)
+
+   `scriptcs -install ScriptCs.ClrMD -pre`
 
 ### ScriptCs.Coderbits
 Script pack for querying the coderbits profile API by [Scott Smith](https://github.com/scottksmith95)
