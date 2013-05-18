@@ -21,3 +21,4 @@ We would like to say big thanks to all the contributors to `scriptcs`!
  - Kevin Trethewey ([KevinT](https://github.com/KevinT))
  - Adam Ralph ([adamralph](https://github.com/adamralph))
  - Patrik Svensson ([patriksvensson](https://github.com/patriksvensson))
+ - Aaron Powell ([aaronpowell](https://github.com/aaronpowell))
