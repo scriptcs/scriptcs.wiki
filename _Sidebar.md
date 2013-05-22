@@ -7,6 +7,7 @@
 - [[Package installation]]
 - [[Writing a script]]
 - [[Debugging a script]]
+- [[REPL]]
 - [[Script Packs master list]]
 - [[Community posts]]
 
