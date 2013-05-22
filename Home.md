@@ -6,6 +6,7 @@ Welcome to the scriptcs wiki!
 	- [Package installation](https://github.com/scriptcs/scriptcs/wiki/Package-installation)
 	- [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
 	- [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
+	- [REPL](https://github.com/scriptcs/scriptcs/wiki/REPL)
 - Script Packs
        - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
        - [Authoring script packs](https://github.com/scriptcs/scriptcs/wiki/Authoring-script-packs)
