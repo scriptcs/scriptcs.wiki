@@ -1,4 +1,4 @@
-scripcs supports [REPL](http://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) which is an acronym for `Read–Eval–Print Loop`. The scriptcs REPL allows you to quickly try out and experiment with C# code without the need of a script file or IDE.
+scriptcs supports [REPL](http://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) which is an acronym for `Read–Eval–Print Loop`. The scriptcs REPL allows you to quickly try out and experiment with C# code without the need of a script file or IDE.
 
 The REPL uses the context of the directory it's executed in, so you automatically have access to all [installed packages](https://github.com/scriptcs/scriptcs/wiki/Package-installation).
 
