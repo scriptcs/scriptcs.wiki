@@ -23,3 +23,4 @@ We would like to say big thanks to all the contributors to `scriptcs`!
  - Patrik Svensson ([patriksvensson](https://github.com/patriksvensson))
  - Aaron Powell ([aaronpowell](https://github.com/aaronpowell))
  - Scott Blomquist ([sblom](https://github.com/sblom))
+ - Tim Erickson ([timerickson](https://github.com/timerickson))
