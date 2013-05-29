@@ -3,7 +3,7 @@
 This is a list of currently available script packs for scriptcs.
 
 ### ScriptCs.AzureMediaServices
-Script pack for using Azure Media Services. By [ejadib](https://github.com/edjadib]
+Script pack for using Azure Media Services. By [ejadib](https://github.com/edjadib)
 
  - [Nuget link](https://nuget.org/packages/ScriptCs.AzureMediaServices/)
  - [Project site](https://github.com/ejadib/scriptcs-azuremediaservices)
