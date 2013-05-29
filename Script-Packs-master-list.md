@@ -50,6 +50,14 @@ NancyFx Script Pack by [adamralph](https://github.com/adamralph)
 
    `Install-Package ScriptCs.Nancy`
 
+### ScriptCs.Net
+A script pack that can be used to easily create TCP servers and clients. By [dschenkelman](https://github.com/dschenkelman)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.Net)
+ - [Project site](https://github.com/dschenkelman/scriptcs-net)
+
+   `scriptcs -install ScriptCs.Net`
+
 ### ScriptCs.Nest
 ScriptCs package for NEST by [Mpdreamz](https://github.com/Mpdreamz)
 
@@ -102,11 +110,3 @@ WPF Script Pack for scriptcs by [khellang](https://github.com/khellang)
  - [Project site](https://github.com/khellang/scriptcs-wpf)
 
    `Install-Package ScriptCs.Wpf`
-
-### ScriptCs.Net
-A script pack that can be used to easily create TCP servers and clients. By [dschenkelman](https://github.com/dschenkelman)
-
- - [Nuget link](http://nuget.org/packages/ScriptCs.Net)
- - [Project site](https://github.com/dschenkelman/scriptcs-net)
-
-   `scriptcs -install ScriptCs.Net`
