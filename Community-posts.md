@@ -27,3 +27,5 @@
 * [Building a scriptcs Script Pack] (http://blog.martindoms.com/2013/05/14/building-scriptcs-script-pack) - Martin Doms gives an excellent explanation on how to build script packs.
 
 * [scriptcs and using Azure Mobile Services from your scripts] (http://www.strathweb.com/2013/05/scriptcs-and-using-azure-mobile-services-from-your-scripts/) - Filip posts on a new script pack which allows you to use Azure Mobile Services from within your scripts
+
+* [Enjoy Windows Azure Media Services in the Comfort of your own Console] (http://blogs.southworks.net/ejadib/2013/05/31/enjoy-windows-azure-media-services-in-the-comfort-of-your-own-console/) - Ezequiel Jadib talks about a new script pack which allows you to use Windows Azure Media Services from within your scripts
