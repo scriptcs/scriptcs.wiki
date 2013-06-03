@@ -1,4 +1,4 @@
-We would like to say big thanks to all the contributors to `scriptcs`!
+We would like to say big thanks to all the contributors to **scriptcs**!
 
  - Paul Stovell ([PaulStovell](https://github.com/PaulStovell))
  - Paul Shmakov ([paul-sh](https://github.com/paul-sh))
@@ -25,3 +25,4 @@ We would like to say big thanks to all the contributors to `scriptcs`!
  - Scott Blomquist ([sblom](https://github.com/sblom))
  - Tim Erickson ([timerickson](https://github.com/timerickson))
  - lbargaoanu ([lbargaoanu](https://github.com/lbargaoanu))
+ - Michael Wade ([SpikeTheMaster](https://github.com/SpikeTheMaster))
