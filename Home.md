@@ -12,6 +12,7 @@ Welcome to the scriptcs wiki!
        - [Authoring script packs](https://github.com/scriptcs/scriptcs/wiki/Authoring-script-packs)
 - Community
        - [List of community blog posts](https://github.com/scriptcs/scriptcs/wiki/Community-posts)
+       - [Presentations & talks](https://github.com/scriptcs/scriptcs/wiki/Presentations-&-talks)
 
 ## scriptcs project
 

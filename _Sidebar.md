@@ -10,6 +10,7 @@
 - [[REPL]]
 - [[Script Packs master list]]
 - [[Community posts]]
+- [[Presentations & talks]]
 
 ***
 
