@@ -1,23 +1,23 @@
 ### Introduction to scriptcs
- - 12.06.2013
+ - 12 June 2013
  - Zurich .NET UG
  - [@filip_woj](http://twitter.com/filip_woj)
  - [slides](http://www.slideshare.net/FilipW/introduction-to-scriptcs)
 
 ### Exploring the C# Scripting Experience with scriptcs
- - 14.06.2013
+ - 14 June 2013
  - NDC Oslo
- - [@jursbatch](http://twitter.com/jrusbatch), [@khellang](http://twitter.com/khellang)
+ - [@jrusbatch](http://twitter.com/jrusbatch), [@khellang](http://twitter.com/khellang)
  - [slides](https://speakerdeck.com/jrusbatch/exploring-the-c-number-scripting-experience-with-scriptcs)
 
 ### ScriptCs for Project-less development
- - 14.06.2013
+ - 14 June 2013
  - Kiev ALT.NET
  - [@AkimBoyko](http://twitter.com/AkimBoyko)
  - [slides](http://akimboyko.github.io/presentations/scriptcs_for_project-less_development.html#/title)
 
 ### C# as a scripting language (Rapid Prototyping with ScriptCs)
-- 04.09.2013
+- 04 September 2013
 - [Herbstcampus 2013] (http://www.herbstcampus.de/hc13/index.html)
 - [@FDeitelhoff](http://twitter.com/FDeitelhoff)
 - slides (not yet online)
