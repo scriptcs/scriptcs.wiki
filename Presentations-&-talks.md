@@ -15,3 +15,9 @@
  - Kiev ALT.NET
  - [@AkimBoyko](http://twitter.com/AkimBoyko)
  - [slides](http://akimboyko.github.io/presentations/scriptcs_for_project-less_development.html#/title)
+
+### C# as a scripting language (Rapid Prototyping with ScriptCs)
+- 04.09.2013
+- Herbstcampus 2013
+- [@FDeitelhoff](http://twitter.com/FDeitelhoff)
+- [slides] (not yet online)
