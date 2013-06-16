@@ -20,4 +20,4 @@
 - 04.09.2013
 - [Herbstcampus 2013] (http://www.herbstcampus.de/hc13/index.html)
 - [@FDeitelhoff](http://twitter.com/FDeitelhoff)
-- [slides] (not yet online)
+- slides (not yet online)
