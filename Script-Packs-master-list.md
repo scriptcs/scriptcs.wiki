@@ -115,6 +115,6 @@ WPF Script Pack for scriptcs by [khellang](https://github.com/khellang)
 Script pack for calculating code metrics on files or scripts by [jjrdk](https://twitter.com/jjrdk)
 
  - [Nuget link](https://nuget.org/packages/scriptcs.metrics)
- - [Project site](http://archicop.codeplex.com/)
+ - [Project site](https://github.com/jjrdk/ScriptCs.Metrics)
 
    `Install-Package ScriptCs.Metrics`
