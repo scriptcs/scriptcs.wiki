@@ -18,6 +18,8 @@
 
 * [Using scriptcs to solve simple scripting problems] (http://iamnotmyself.com/2013/04/24/using-scriptcs-to-solve-simple-scripting-problems/) - Bobby Johnson blogs on using scriptcs for simple file automation tasks.
 
+* [Extract Pages from a PDF Using Scriptcs](http://adamralph.com/2013/07/06/extract-pages-from-a-pdf-with-scriptcs/) - Adam Ralph shows how to quickly extract specific pages from a PDF document using a small  scriptcs script.
+
 ## REPL
 
 * [scriptcs gets a REPL] (http://codebetter.com/glennblock/2013/05/07/scriptcs-gets-a-repl/) - Glenn posts on the new REPL functionality introduced in the latest release.
