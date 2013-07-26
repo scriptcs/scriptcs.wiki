@@ -10,6 +10,10 @@
 
 * [ScriptCS or PowerShell: Part 1](http://www.beefycode.com/post/ScriptCS-or-PowerShell-part-1.aspx) - Jim Christopher shows off a PowerShell module he wrote that allows you to invoke scriptcs from PowerShell.
 
+* [Taking Baby Steps with ScriptCS](http://elegantcode.com/2013/05/31/taking-baby-steps-with-scriptcs/?utm_source=rss&utm_medium=rss&utm_campaign=taking-baby-steps-with-scriptcs) Jan Van Ryswyck writes about his first experiences with scriptcs
+
+* [scriptcs - C# the way you wanted it to be](http://www.dotnetcurry.com/magazine/dnc-magazine-issue7.aspx) - An article in the DNC magazine by Filip providing an introduction into and overview of the scriptcs project. (Free) Registration required to download the magazine in PDF format.
+
 ## Automation
 
 * [Using scriptcs to solve simple scripting problems] (http://iamnotmyself.com/2013/04/24/using-scriptcs-to-solve-simple-scripting-problems/) - Bobby Johnson blogs on using scriptcs for simple file automation tasks.
@@ -31,3 +35,13 @@
 * [scriptcs and using Azure Mobile Services from your scripts] (http://www.strathweb.com/2013/05/scriptcs-and-using-azure-mobile-services-from-your-scripts/) - Filip posts on a new script pack which allows you to use Azure Mobile Services from within your scripts
 
 * [Enjoy Windows Azure Media Services in the Comfort of your own Console] (http://blogs.southworks.net/ejadib/2013/05/31/enjoy-windows-azure-media-services-in-the-comfort-of-your-own-console/) - Ezequiel Jadib talks about a new script pack which allows you to use Windows Azure Media Services from within your scripts
+
+* [http://svendberg.net/2013/06/25/dynamics-crm-toolbox-using-scriptcs/](Dynamics CRM toolbox using scriptcs) - Harald Svendberg how to use Dynamics CRM toolbox with his scriptcs script pack
+
+## Non-English
+
+* [PL] [scriptcs czyli C# bez ceremonii](http://www.benedykt.net/2013/07/22/scriptcs-czyli-c-bez-ceremonii/)
+
+* [PL] [scriptcs i szybki prototyp z WebAPI](http://www.benedykt.net/2013/07/25/scriptcs-i-szybki-prototyp-z-webapi/)
+
+* [FR] [Créer un chat en temps réel avec SignalR et ScriptCs](http://www.kevinrapaille.com/2013/07/creer-un-chat-en-temps-reel-avec-signalr-et-scriptcs/?utm_content=buffer5082f&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
