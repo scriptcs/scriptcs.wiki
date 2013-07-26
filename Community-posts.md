@@ -18,6 +18,8 @@
 
 * [scriptcs gets a REPL] (http://codebetter.com/glennblock/2013/05/07/scriptcs-gets-a-repl/) - Glenn posts on the new REPL functionality introduced in the latest release.
 
+* [scriptcs and multline REPL](http://www.strathweb.com/2013/07/scriptcs-and-multiline-repl/) - Filip showcases the support for multiline constructs in REPL
+
 * [CLR Diagnostics with ClrMD and ScriptCS REPL - ScriptCS.ClrDiagnostics] (https://www.piotrwalat.net/clr-diagnostics-with-clrmd-and-scriptcs-repl-scriptcs-clrdiagnostics/) - Piotr posts about a very cool new script pack that allows you to remotely attach to and debug processes in the REPL.
 
 ## Script packs
