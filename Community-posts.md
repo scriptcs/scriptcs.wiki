@@ -38,7 +38,9 @@
 
 * [Enjoy Windows Azure Media Services in the Comfort of your own Console] (http://blogs.southworks.net/ejadib/2013/05/31/enjoy-windows-azure-media-services-in-the-comfort-of-your-own-console/) - Ezequiel Jadib talks about a new script pack which allows you to use Windows Azure Media Services from within your scripts
 
-* [http://svendberg.net/2013/06/25/dynamics-crm-toolbox-using-scriptcs/](Dynamics CRM toolbox using scriptcs) - Harald Svendberg how to use Dynamics CRM toolbox with his scriptcs script pack
+* [Dynamics CRM toolbox using scriptcs](http://svendberg.net/2013/06/25/dynamics-crm-toolbox-using-scriptcs/) - Harald Svendberg how to use Dynamics CRM toolbox with his scriptcs script pack
+
+* [My First Script Pack (code metrics)](http://www.reimers.dk/jacob-reimers-blog/my-first-script-pack) - Jacob Reimers talks about his script pack which calculates code metrics on an arbitrary code snippet.  
 
 ## Non-English
 
