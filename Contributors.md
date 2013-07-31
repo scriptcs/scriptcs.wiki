@@ -26,3 +26,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Tim Erickson ([timerickson](https://github.com/timerickson))
  - Lucian Bargaoanu ([lbargaoanu](https://github.com/lbargaoanu))
  - Michael Wade ([SpikeTheMaster](https://github.com/SpikeTheMaster))
+ - Daniel Marbach ([danielmarbach](https://github.com/danielmarbach))
