@@ -56,7 +56,7 @@ Finally, once all the desired packages are downloaded, you should run
 
 	`scriptcs -restore` 
 
-to copy the downloaded assemblies into `bin` folder (again, th3at's where `scriptcs` will look for them at runtime).
+to copy the downloaded assemblies into `bin` folder (again, that's where `scriptcs` will look for them at runtime).
 
 If you don' want to to install by packages name, but rather by using `packages.config`, that's obviously fine too - as long as the packages get installed into the `packages` folder. However, you should be aware that `nuget.exe` does not download dependencies when installing against `packages.config` (contrary to the built in `scriptcs -install`) - therefore, you'd need to specify all packages and their dependencies explicitly. 
 
