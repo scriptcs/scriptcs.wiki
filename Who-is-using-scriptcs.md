@@ -1,4 +1,4 @@
-# Who is using scriptcs?
+# Who is using scriptcs
 
 If you're using scriptcs, update this page and let us know!
 
