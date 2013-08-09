@@ -118,3 +118,11 @@ Script pack for calculating code metrics on files or scripts by [jjrdk](https://
  - [Project site](https://github.com/jjrdk/ScriptCs.Metrics)
 
    `Install-Package ScriptCs.Metrics`
+
+### ScriptCs.SignalR
+Script pack for self-hosting SignalR in a script by [MartinDoms](https://github.com/MartinDoms)
+
+ - [Nuget link](http://www.nuget.org/packages/ScriptCs.SignalR)
+ - [Project site](https://github.com/MartinDoms/ScriptCs.SignalR)
+
+   `Install-Package ScriptCs.SignalR`
