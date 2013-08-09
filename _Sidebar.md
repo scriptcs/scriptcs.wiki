@@ -9,6 +9,7 @@
 - [[Debugging a script]]
 - [[REPL]]
 - [[Script Packs master list]]
+- [[Authoring script packs]]
 - [[Community posts]]
 - [[Presentations & talks]]
 
@@ -16,3 +17,4 @@
 
 - [[Goals and Roadmap]]
 - [[Contributors]]
+- [[Who is using scriptcs]]
