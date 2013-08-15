@@ -28,3 +28,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Michael Wade ([SpikeTheMaster](https://github.com/SpikeTheMaster))
  - Daniel Marbach ([danielmarbach](https://github.com/danielmarbach))
  - Tomas Jansson ([mastoj](https://github.com/mastoj))
+ - Michał Sakowicz ([sakowiczm](https://github.com/sakowiczm))
