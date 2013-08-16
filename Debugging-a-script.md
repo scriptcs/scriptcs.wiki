@@ -9,25 +9,18 @@ Prerequisites
 
 Steps
 -----
+
 1. Open Visual Studio.
-2. Open the **Open Project** dialog by navigating to File -> Open -> Project/Solution.
-	![open project](https://raw.github.com/scriptcs/scriptcs/dev/docs/images/DEBUGGING/openscriptcs.png)
-	
-	The resulting solution explorer should look like this:
-
-	![solution explorer](https://raw.github.com/scriptcs/scriptcs/dev/docs/images/DEBUGGING/solutionExplorer.png)
-3. Right-click the scriptcs solution item and click **Properties**.
-4. Provide values for the following fields:
-	* Arguments: `server.csx -debug`
+1. Open the **Open Project** dialog by navigating to File -> Open -> Project/Solution.
+1. Locate the folder where the scriptcs.exe file is located and open the executable file. Yes, you can open an .exe in VS!
+1. Right-click the scriptcs solution item and click **Properties**.
+1. Provide values for the following fields:
+	* Arguments: `server.csx -inMemory`
 	* Working directory: the source folder of the app you want to debug, in this the directory where server.csx is located.
-		![properties](https://raw.github.com/scriptcs/scriptcs/dev/docs/images/DEBUGGING/rightClick.png)
-5. Close the **Properties** window and save the solution.
-6. Add server.csx to the solution by right-clicking the solution and selecting **Add Existing Item**.
-7. Set a breakpoint in the `return "Hello World";` line of the **TestController**.
-	![set breakpoint](https://raw.github.com/scriptcs/scriptcs/dev/docs/images/DEBUGGING/breakpoint.png)
-8. Press F5.
-9. Open any browser and navigate to localhost:8080/api/test.
-
+1. Close the **Properties** window and save the solution.
+1. Add server.csx to the solution by right-clicking the solution and selecting **Add Existing Item**.
+1. Set a breakpoint in the `return "Hello World";` line of the **TestController**.
+1. Press F5.
+1. Open any browser and navigate to localhost:8080/api/test.
 
 That's it, the breakpoint will be hit. You have all the goodness of VS, such as the Immediate Window, Add Watch to help you debugging.
-![hit breakpoint](https://raw.github.com/scriptcs/scriptcs/dev/docs/images/DEBUGGING/hitbreakpoint.png)
