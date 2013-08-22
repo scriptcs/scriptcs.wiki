@@ -1,5 +1,7 @@
 ## General
 
+* [scriptcs - Living on the edge in C# without a project on the wings of Rosyln and Nuget] (http://codebetter.com/glennblock/2013/02/28/scriptcs-living-on-the-edge-in-c-without-a-project-on-the-wings-of-roslyn-and-nuget/) - Where scriptcs came from.
+
 * [Getting started with ScriptCS] (http://scottksmith.com/blog/2013/05/08/getting-started-with-scriptcs/) - Scott Smith walks you through the basics.
 
 * [Deeper Dive into ScriptCS] (http://scottksmith.com/blog/2013/05/14/deeper-dive-into-scriptcs/) - Scott Smith dives deeper into REPL, Script Packs, and more.
