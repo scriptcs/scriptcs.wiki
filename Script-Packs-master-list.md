@@ -1,5 +1,3 @@
-# Script Packs master list
-
 This is a list of currently available script packs for scriptcs.
 
 ### ScriptCs.AzureMediaServices
