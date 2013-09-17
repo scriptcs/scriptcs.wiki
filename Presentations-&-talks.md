@@ -21,3 +21,9 @@
 - [Herbstcampus 2013] (http://www.herbstcampus.de/hc13/index.html)
 - [@FDeitelhoff](http://twitter.com/FDeitelhoff)
 - slides (not yet online)
+
+### Introduction to scriptcs
+ - 19 September 2013
+ - Zentral Schweiz .NET UG
+ - [@filip_woj](http://twitter.com/filip_woj)
+ - slides (not yet online)
