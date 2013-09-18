@@ -57,7 +57,7 @@ A script pack that can be used to easily create TCP servers and clients. By [dsc
    `scriptcs -install ScriptCs.Net`
 
 ### ScriptCs.Nest
-ScriptCs package for NEST by [Mpdreamz](https://github.com/Mpdreamz)
+ScriptCs package for [NEST](http://nest.azurewebsites.net/) by [Mpdreamz](https://github.com/Mpdreamz)
 
  - [Nuget link](http://nuget.org/packages/ScriptCs.Nest/)
  - [Project site](https://github.com/Mpdreamz/scriptcs-nest)
