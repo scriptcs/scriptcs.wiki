@@ -1,9 +1,3 @@
-### C# on a diet with scriptcs
- - 9 Sept 2013
- - Tech Ed New Zealand
- - [@gblock](http://www.twitter.com/gblock)
- - [video](http://channel9.msdn.com/Events/TechEd/NewZealand/2013/DEV304)
-
 ### Introduction to scriptcs
  - 12 June 2013
  - Zurich .NET UG
@@ -27,6 +21,12 @@
 - [Herbstcampus 2013] (http://www.herbstcampus.de/hc13/index.html)
 - [@FDeitelhoff](http://twitter.com/FDeitelhoff)
 - slides (not yet online)
+
+### C# on a diet with scriptcs
+ - 09 Sept 2013
+ - Tech Ed New Zealand
+ - [@gblock](http://www.twitter.com/gblock)
+ - [video](http://channel9.msdn.com/Events/TechEd/NewZealand/2013/DEV304)
 
 ### Introduction to scriptcs
  - 19 September 2013
