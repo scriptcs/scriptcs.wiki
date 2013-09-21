@@ -23,7 +23,7 @@
 - slides (not yet online)
 
 ### C# on a diet with scriptcs
- - 09 Sept 2013
+ - 09 September 2013
  - Tech Ed New Zealand
  - [@gblock](http://www.twitter.com/gblock)
  - [video](http://channel9.msdn.com/Events/TechEd/NewZealand/2013/DEV304)
