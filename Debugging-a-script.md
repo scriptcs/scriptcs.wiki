@@ -5,7 +5,7 @@ This document explains by example the steps required to use Visual Studio to deb
 Prerequisites
 --------------
 1. The following example shows how you can debug the [WebApiHost sample](https://github.com/scriptcs/scriptcs-samples/tree/master/webapihost). This procedure assumes that you have the .csx, packages.config and Packages folder already setup.
-2. You must have the [Roslyn CTP](http://msdn.microsoft.com/en-us/vstudio/roslyn.aspx) installed to get VS to recognize .csx files.
+2. You must have Visual Studio 2012, the [Visual Studio 2012 SDK](http://www.microsoft.com/en-us/download/details.aspx?id=30668), and [Roslyn CTP](http://msdn.microsoft.com/en-us/vstudio/roslyn.aspx) installed.
 
 Steps
 -----
