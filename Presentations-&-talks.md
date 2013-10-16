@@ -33,3 +33,9 @@
  - Zentral Schweiz .NET UG
  - [@filip_woj](http://twitter.com/filip_woj)
  - slides (not yet online)
+
+### scriptcs - C# na diecie [PL]
+ - 12 October 2013
+ - dotNetConfPL
+ - [@filip_woj](http://twitter.com/filip_woj)
+ - [video](http://www.youtube.com/watch?v=d72N_ZyvlMA&noredirect=1)
