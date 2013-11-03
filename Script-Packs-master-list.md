@@ -129,3 +129,11 @@ Script pack for self-hosting SignalR in a script by [MartinDoms](https://github.
  - [Project site](https://github.com/MartinDoms/ScriptCs.SignalR)
 
    `Install-Package ScriptCs.SignalR`
+
+### ScriptCs.Octokit
+Octokit.net Script Pack for ScriptCs by [alfhenrik](https://github.com/alfhenrik)
+
+ - [Nuget link](http://www.nuget.org/packages/ScriptCs.Octokit)
+ - [Project site](https://github.com/alfhenrik/ScriptCs.Octokit)
+
+   `scriptcs -install ScriptCs.Octokit -pre`
