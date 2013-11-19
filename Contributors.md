@@ -31,3 +31,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Michał Sakowicz ([sakowiczm](https://github.com/sakowiczm))
  - John Du Hart ([johnduhart](https://github.com/johnduhart))
  - Collin Bennett ([BlackFrog1](https://github.com/BlackFrog1))
+ - Robson de Almeida ([robsondealmeida](https://github.com/robsondealmeida))
