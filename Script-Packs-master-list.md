@@ -145,3 +145,11 @@ Script pack for testing Windows Phone 8 push notification channels, by [piccoloa
  - [Project site](https://github.com/piccoloaiutante/ScriptCs.MPNSTester)
 
    `scriptcs -install ScriptCs.MPNSTester`
+
+### ScriptCs.AzureManagement
+Script Pack that provides management of Windows Azure resources via the Windows Azure Management Libraries by [paulbouwer](https://github.com/paulbouwer)
+
+ - [Nuget link](https://www.nuget.org/packages/ScriptCs.AzureManagement/0.1.0-preview)
+ - [Project site](https://github.com/paulbouwer/scriptcs-azuremanagement)
+
+   `scriptcs -install ScriptCs.AzureManagement -pre`
