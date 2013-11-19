@@ -32,3 +32,5 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - John Du Hart ([johnduhart](https://github.com/johnduhart))
  - Collin Bennett ([BlackFrog1](https://github.com/BlackFrog1))
  - Robson de Almeida ([robsondealmeida](https://github.com/robsondealmeida))
+ - Marco B ([marcob](https://github.com/marcob))
+ - Ken Dale ([kendaleiv](https://github.com/kendaleiv))
