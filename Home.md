@@ -5,6 +5,7 @@ Welcome to the scriptcs wiki!
 - Using scriptcs
 	- [Package installation](https://github.com/scriptcs/scriptcs/wiki/Package-installation)
 	- [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
+	- [Compiling to a .dll](https://github.com/scriptcs/scriptcs/wiki/Compiling-to-a-.dll)
 	- [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
 	- [REPL](https://github.com/scriptcs/scriptcs/wiki/REPL)
 - Script Packs
