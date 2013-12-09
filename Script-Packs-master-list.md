@@ -153,3 +153,11 @@ Script Pack that provides management of Windows Azure resources via the Windows 
  - [Project site](https://github.com/paulbouwer/scriptcs-azuremanagement)
 
    `scriptcs -install ScriptCs.AzureManagement -pre`
+
+### ScriptCs.SsRedis
+Script Pack that facilitates working with Redis through ServiceStack.Redis by [filipw](https://github.com/filipw)
+
+ - [Nuget link](https://www.nuget.org/packages/ScriptCs.SsRedis/)
+ - [Project site](https://github.com/filipw/ScriptCs.SsRedis)
+
+   `scriptcs -install ScriptCs.SsRedis`
