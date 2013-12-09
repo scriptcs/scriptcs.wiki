@@ -30,6 +30,8 @@
 
 * [CLR Diagnostics with ClrMD and ScriptCS REPL - ScriptCS.ClrDiagnostics] (https://www.piotrwalat.net/clr-diagnostics-with-clrmd-and-scriptcs-repl-scriptcs-clrdiagnostics/) - Piotr posts about a very cool new script pack that allows you to remotely attach to and debug processes in the REPL.
 
+* [Easier Redis development with scriptcs and ServiceStack.Redis powered C# REPL](http://www.strathweb.com/2013/12/easier-redis-development-scriptcs-servicestack-redis-powered-c-repl/) - Filip talks about using scriptcs REPL to facilitate work with Redis
+
 ## Script packs
 
 * [Scripting ease with Script Packs] (http://codebetter.com/glennblock/2013/05/14/scripting-ease-with-script-packs/) - Glenn talks about WHY of Script packs and gives examples of the benefits they provide.
