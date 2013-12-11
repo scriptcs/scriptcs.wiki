@@ -40,6 +40,14 @@ Script pack for querying the coderbits profile API by [Scott Smith](https://gith
 
    `scriptcs -install ScriptCs.Coderbits`
 
+### ScriptCs.FluentAutomation
+FluentAutomation Script Pack by [stirno](https://github.com/stirno)
+
+ - [Nuget link](https://nuget.org/packages/ScriptCs.FluentAutomation)
+ - [Project site](https://github.com/stirno/ScriptCs.FluentAutomation)
+
+   `scriptcs -install ScriptCs.FluentAutomation`
+
 ### ScriptCs.Nancy
 NancyFx Script Pack by [adamralph](https://github.com/adamralph)
 
