@@ -39,3 +39,9 @@
  - dotNetConfPL
  - [@filip_woj](http://twitter.com/filip_woj)
  - [video](http://www.youtube.com/watch?v=d72N_ZyvlMA&noredirect=1)
+
+### Love at first site - scriptcs and WAML
+ - 13 November 2013
+ - Brisbane Azure User Group
+ - [@pbouwer](http://www.twitter.com/pbouwer)
+ - [slides](https://speakerdeck.com/paulbouwer/love-at-first-site-scriptcs-and-waml)
