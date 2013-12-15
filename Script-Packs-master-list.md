@@ -48,6 +48,14 @@ FluentAutomation Script Pack by [stirno](https://github.com/stirno)
 
    `scriptcs -install ScriptCs.FluentAutomation`
 
+### ScriptCs.Gui
+A lightweight GUI toolkit for ScriptCS. It helps the programmer to create fully interactive forms from the REPL while keeping the REPL responsive. By [hemme](https://github.com/hemme)
+
+ - [Nuget link](https://nuget.org/packages/ScriptCs.Gui)
+ - [Project site](https://github.com/hemme/scriptcs-gui)
+
+   `scriptcs -install ScriptCs.Gui`
+
 ### ScriptCs.Nancy
 NancyFx Script Pack by [adamralph](https://github.com/adamralph)
 
