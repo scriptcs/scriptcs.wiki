@@ -76,7 +76,7 @@ NancyFx Script Pack by [adamralph](https://github.com/adamralph)
 A script pack that can be used to easily create TCP servers and clients. By [dschenkelman](https://github.com/dschenkelman)
 
  - [Nuget link](http://nuget.org/packages/ScriptCs.Net)
- - [Project site](https://github.com/dschenkelman/scriptcs-net)
+ - [Project site](https://github.com/scriptcs-contrib/scriptcs-net)
 
    `scriptcs -install ScriptCs.Net`
 
