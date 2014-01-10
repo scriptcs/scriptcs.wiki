@@ -34,3 +34,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Robson de Almeida ([robsondealmeida](https://github.com/robsondealmeida))
  - Marco B ([marcob](https://github.com/marcob))
  - Ken Dale ([kendaleiv](https://github.com/kendaleiv))
+ - Jeff Handley ([jeffhandley](https://github.com/jeffhandley ))
