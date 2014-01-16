@@ -144,7 +144,10 @@ Script pack for calculating code metrics on files or scripts by [jjrdk](https://
 ### ScriptCs.Shovel
 A script pack enabling the creation of build scripts by [@jancowol](https://twitter.com/jancowol).
 
-- [Project site](https://github.com/jancowol/Shovel) 
+- [Nuget link](https://www.nuget.org/packages/ScriptCs.Shovel)
+- [Project site](https://github.com/jancowol/Shovel)
+
+    `scriptcs -install ScriptCs.Shovel`
 
 ### ScriptCs.SignalR
 Script pack for self-hosting SignalR in a script by [MartinDoms](https://github.com/MartinDoms)
