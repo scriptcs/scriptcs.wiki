@@ -96,6 +96,15 @@ NUnit script pack for scriptcs by [filipw](https://github.com/filipw)
 
     `Install-Package ScriptCs.NUnit`
 
+### ScriptCs.Request
+A script pack which allows you to write very clean and declarative scripts performing HTTP requests without all the usual boilerplate code. Also supports implicit serialization of your classes using Json.NET. 
+By [martinobrink](https://github.com/martinobrink)
+
+ - [Nuget link](http://nuget.org/packages/ScriptCs.Request/)
+ - [Project site](https://github.com/martinobrink/ScriptCs.Request)
+
+    `Install-Package ScriptCs.Request`
+
 ### ScriptCs.ScriptPackBoilerplate
 A template for building ScriptCS script packs by [Scott Smith](https://github.com/scottksmith95)
 
