@@ -4,7 +4,7 @@ This is a list of currently available script packs for scriptcs.
 Script Pack that provides management of Windows Azure resources via the Windows Azure Management Libraries by [paulbouwer](https://github.com/paulbouwer)
 
  - [Nuget link](https://www.nuget.org/packages/ScriptCs.AzureManagement)
- - [Project site](https://github.com/paulbouwer/scriptcs-azuremanagement)
+ - [Project site](https://github.com/WindowsAzure-Contrib/scriptcs-azuremanagement)
 
    `scriptcs -install ScriptCs.AzureManagement -pre`
 
