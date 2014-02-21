@@ -75,7 +75,7 @@ This allows you to use yours or third-party compiled .NET assemblies within your
 
 `#r` is not a `scriptcs` invention, but rather a C# REPL standard. As a consequence of this, if you have Roslyn CTP installed and you use C# Interactive Window, you can copy paste you CSX file there and the `#r` directive will be correctly recognized.
 
-### Passing arguments to a script
+## Passing arguments to a script
 
 You can pass arguments to your scripts using `--` as a delimiter. For example:
 ```
