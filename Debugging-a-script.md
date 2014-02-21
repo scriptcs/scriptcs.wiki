@@ -15,7 +15,7 @@ Steps
 1. Locate the folder where the scriptcs.exe file is located and open the executable file. Yes, you can open an .exe in VS!
 1. Right-click the scriptcs solution item and click **Properties**.
 1. Provide values for the following fields:
-	* Arguments: `server.csx`
+	* Arguments: `server.csx -debug`
 	* Working directory: the source folder of the app you want to debug, in this the directory where server.csx is located.
 1. Close the **Properties** window and save the solution.
 1. Add server.csx to the solution by right-clicking the solution and selecting **Add Existing Item**.
