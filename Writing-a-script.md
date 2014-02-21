@@ -74,3 +74,18 @@ This allows you to use yours or third-party compiled .NET assemblies within your
 * it's not needed to manually reference NuGet packages - they will be loaded automatically (don't forget to `scriptcs -install`).
 
 `#r` is not a `scriptcs` invention, but rather a C# REPL standard. As a consequence of this, if you have Roslyn CTP installed and you use C# Interactive Window, you can copy paste you CSX file there and the `#r` directive will be correctly recognized.
+
+### Passing arguments to a script
+
+You can pass arguments to your scripts using `--` as a delimiter. For example:
+```
+    scriptcs my.csx -- arg1 arg2
+```
+
+In the script, arguments can be access by inspecting the `Env.ScriptArgs` collection, which itself is an `IReadOnlyList<string>`.
+
+```
+	Console.WriteLine("Argument one is {0}", Env.ScriptArgs[0]);
+	Console.WriteLine("Argument two is {0}", Env.ScriptArgs[1]);
+	Console.WriteLine("Argument count is {0}", Env.ScriptArgs.Count);
+```
