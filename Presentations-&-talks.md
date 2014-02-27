@@ -34,6 +34,13 @@
  - [@filip_woj](http://twitter.com/filip_woj)
  - slides (not yet online)
 
+### scriptcs [DE]
+ - 11 October 2013
+ - NRW Conf 2013
+ - [@FDeitelhoff](http://twitter.com/fdeitelhoff)
+ - [slides](http://de.slideshare.net/FDeitelhoff/scriptcs-nrw-conf-2013)
+ - [Review](http://www.fabiandeitelhoff.de/2013/10/mein-review-der-nrw-conf-2013/)
+
 ### scriptcs - C# na diecie [PL]
  - 12 October 2013
  - dotNetConfPL
