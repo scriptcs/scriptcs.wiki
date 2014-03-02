@@ -35,7 +35,7 @@ At this point, you might ask which package feeds will `scriptcs -install` use?
 
 We rely on the regular [NuGet.config convention](http://docs.nuget.org/docs/reference/nuget-config-file). Here's the order of precedence when locating this file:
 
- 1. Local `NuGet.config` in the script folder, or in the `packages` folder relative to the script location, feeds from that file will be used. This is especially useful if, for a given script app, you want to pull something from private feed or if you are testing local packages from your own hard disk.
+ 1. Local `NuGet.config` in the script folder. This is especially useful if, for a given script app, you want to pull something from private feed or if you are testing local packages from your own hard disk.
 
  2. Main `NuGet.config` from `%APPDATA%\NuGet\`. If you use Visual Studio, this is the same file that VS Package Manager uses, so if you have pre-configured any feeds there, scriptcs will actually pick them up.
 
