@@ -36,3 +36,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Ken Dale ([kendaleiv](https://github.com/kendaleiv))
  - Jeff Handley ([jeffhandley](https://github.com/jeffhandley ))
  - Paul Bouwer ([paulbouwer](https://github.com/paulbouwer))
+ - Itzhak Kasovitch ([ikasovitch](https://github.com/ikasovitch))
