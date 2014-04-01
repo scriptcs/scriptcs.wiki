@@ -96,6 +96,14 @@ NUnit script pack for scriptcs by [filipw](https://github.com/filipw)
 
     `Install-Package ScriptCs.NUnit`
 
+### ScriptCs.ObjectDumper.ScriptPack
+Script Pack that provides provides object dumper behaviour by [paulbouwer](https://github.com/paulbouwer)
+
+ - [Nuget link](https://www.nuget.org/packages/ScriptCs.ObjectDumper.ScriptPack)
+ - [Project site](https://github.com/paulbouwer/scriptcs-objectdumper)
+
+   `scriptcs -install ScriptCs.ObjectDumper.ScriptPack`
+
 ### ScriptCs.Request
 A script pack which allows you to write very clean and declarative scripts performing HTTP requests without all the usual boilerplate code. Also supports implicit serialization of your classes using Json.NET. 
 By [martinobrink](https://github.com/martinobrink)
