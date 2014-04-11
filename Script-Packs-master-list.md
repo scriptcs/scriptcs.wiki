@@ -64,6 +64,16 @@ A lightweight GUI toolkit for ScriptCS. It helps the programmer to create fully 
 
    `scriptcs -install ScriptCs.Gui`
 
+### ScriptCs.Logger.ScriptPack
+Script Pack that provides a simple logger by [paulbouwer](https://github.com/paulbouwer)
+
+This script pack allows a log level to be set at the script level and provides the following methods to write out messages at the appropriate log level : Error, Warn, Info and Debug
+
+ - [Nuget link](https://www.nuget.org/packages/ScriptCs.Logger.ScriptPack/)
+ - [Project site](https://github.com/paulbouwer/scriptcs-logger)
+
+   `scriptcs -install ScriptCs.Logger.ScriptPack`
+
 ### ScriptCs.Nancy
 NancyFx Script Pack by [adamralph](https://github.com/adamralph)
 
