@@ -7,7 +7,7 @@ You can also (just like in script files) use the [#load](https://github.com/scri
 ## Usage
 
 The scriptcs REPL can be started by running scriptcs without any parameters.  
-To exit, press `Enter` at the command prompt or `CTRL+C` at any time.
+To exit, press `CTRL+C` at any time.
 
 ### Referencing assemblies from REPL
 
