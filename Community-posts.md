@@ -53,3 +53,7 @@
 * [PL] [scriptcs i szybki prototyp z WebAPI](http://www.benedykt.net/2013/07/25/scriptcs-i-szybki-prototyp-z-webapi/)
 
 * [FR] [Créer un chat en temps réel avec SignalR et ScriptCs](http://www.kevinrapaille.com/2013/07/creer-un-chat-en-temps-reel-avec-signalr-et-scriptcs/?utm_content=buffer5082f&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
+
+* [ES] [Scriptcs: C# sin Visual Studio](http://blog.koalite.com/2013/03/scriptcs-c-sin-visual-studio/)
+
+* [ES] [Scriptcs y Katana: aplicaciones web ligeras en C#](http://blog.koalite.com/2013/11/scriptcs-y-katana-aplicaciones-web-ligeras-en-c/)
