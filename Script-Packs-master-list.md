@@ -24,6 +24,14 @@ Script pack for accessing Azure Mobile Services. By [filipw](https://github.com/
 
    `scriptcs -install ScriptCs.AzureMobileServices`
 
+### Bau
+The C# task runner.
+
+ - [Nuget link](https://www.nuget.org/packages/Bau/)
+ - [Project site](https://github.com/bau-build/bau)
+
+   `scriptcs -install Bau -pre`
+
 ### ScriptCs.ClrDiagnostics
 ScriptCS script pack that allows for interactive managed process diagnostics under REPL. Uses CLR Memory Diagnostics (ClrMD) library. By [pwalat](https://github.com/pwalat)
 
