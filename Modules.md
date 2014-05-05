@@ -30,7 +30,7 @@ Here are the steps for authoring a module.
 * Implement the `IModule` interface.
 
 
-Below is an example of a super simple HelloWorld Module.
+Below is an example of a super simple HelloWorld Module which simply writes a "Hello World" message to the console when the module is loaded.
 
 ```csharp
 [Module("helloworld", Extensions = "csx")]
