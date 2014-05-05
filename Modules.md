@@ -6,8 +6,9 @@ A few examples of the kinds of things you can do with modules:
 
 * Introduce a new engine for executing scripts. The Roslyn, Mono and FSharp engines are all deployed as modules.
 * Register custom line processors.
-* Replace the existing FilePreProcessor with a derived one.
+* Replace the existing FilePreProcessor with a derived one that does special parsing.
 * Introduce a custom script host 
+* Replace the File System with an alternative implementation, like one that can talk to Azure Blob Storage or S3.
 
 
 
