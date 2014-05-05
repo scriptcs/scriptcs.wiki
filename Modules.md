@@ -13,25 +13,28 @@ A few examples of the kinds of things you can do with modules:
 
 As you can see modules are extremely powerful!
 
-#Installing Modules
+#Installing 
 Modules are installed via nuget as packages. Unlike script packs, these packages are stored in a global location as they apply to scriptcs itself rather than to a particular script. To install a module you use the `-install` and `-g` parameters on scriptcs. 
 
 ```
 scriptcs -install -g ScriptCs.MyModule
 ```
 
-#Authoring Modules
+#Loading 
+At runtime scriptcs will automatically discover, load and initialize modules. 
 
-Here are the steps for authoring a module.
+#Authoring 
+Here are the steps for authoring a module:
 
 * Create a new .NET 4.5 class library. Name it with the template ScriptCs.[ModuleName]Module i.e. `ScriptCs.MyModule`
 * Add scriptcs packages
   * If you are going to derive from existing scriptcs services, add a nuget reference to the `ScriptCs.Hosting' package.
   * Otherwise add a nuget reference to the `ScriptCs.Contracts` package.
+* Add additional packages
+  * If your module will depend on other nuget packages, you should add them as nuget references.
 * Create a new class for the module. Name it with the template [ModuleName]Module.
 * Add a `using ScriptCs;` to the class.
 * Implement the `IModule` interface.
-
 
 Below is an example of a super simple HelloWorld Module which simply writes a "Hello World" message to the console when the module is loaded.
 
@@ -46,5 +49,14 @@ public class HelloWorldModule : IModule
 }
 ```
 
+# IModuleConfiguration
 
+# Testing and Debugging.
+While developing a module, you will need to test it and may need to step through and debug. To test your module follow these steps.
+
+1. Create a folder for running the test i.e. `Test`
+1. Add a bin folder underneath i.e. `Test/bin`
+1. Set the module project to compile to the bin folder you just created and build it. You can also copy the module directly into the bin folder.
+1. In the parent folder i.e `Test` run `scriptcs -modules [name]` subsituting name for the name of the module that was specified in the `[Module]` attribute.
+1. You module should load and execute. 
  
