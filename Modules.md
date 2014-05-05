@@ -1,6 +1,6 @@
 #What is a Module?
 
-A _Module_ is a unit of functionality that extends the scriptcs runtime itself. Modules have access to all the core service that scriptcs uses, they can modify existing services, replace them completely or introduce new services.
+A _Module_ is a unit of functionality that extends the scriptcs runtime itself. Modules have access to all the core service that scriptcs uses, they can modify existing services, replace them completely or introduce new services. 
 
 A few examples of the kinds of things you can do with modules:
 
@@ -9,6 +9,9 @@ A few examples of the kinds of things you can do with modules:
 * Replace the existing FilePreProcessor with a derived one that does special parsing.
 * Introduce a custom script host 
 * Replace the File System with an alternative implementation, like one that can talk to Azure Blob Storage or S3.
+* Register new REPL commands (future)
+
+As you can see modules are extremely powerful.
 
 #Installing Modules
 Modules are installed via nuget as packages. Unlike script packs, these packages are stored in a global location as they apply to scriptcs itself rather than to a particular script. To install a module you use the `-install` and `-g` parameters on scriptcs. 
@@ -34,7 +37,7 @@ Below is an example of a super simple HelloWorld Module which simply writes a "H
 
 ```csharp
 [Module("helloworld", Extensions = "csx")]
-public class HelloWorld : IModule
+public class HelloWorldModule : IModule
 {
     public void Initialize(IModuleConfiguration config)
     {
