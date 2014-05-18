@@ -56,6 +56,14 @@ Script pack for querying the coderbits profile API by [Scott Smith](https://gith
 
    `scriptcs -install ScriptCs.Coderbits`
 
+### ScriptCs.Edge
+Script pack for invoking node.js scripts via Edge. 
+
+ - [Nuget link](http://www.nuget.org/packages/ScriptCs.Edge)
+ - [Project site](https://github.com/scriptcs-contrib/scriptcs-edge)
+
+   `scriptcs -install ScriptCs.Edge`
+
 ### ScriptCs.FluentAutomation
 FluentAutomation Script Pack by [stirno](https://github.com/stirno)
 
