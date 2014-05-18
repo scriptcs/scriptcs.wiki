@@ -14,4 +14,4 @@ To use a script pack, install it from NuGet and use the scriptcs `Require<T>` me
 
 For more script packs, see the [[Script Packs master list ]].
 
-For information about authoring script packs, see [[https://github.com/scriptcs/scriptcs/wiki/Authoring-script-packs]].
+For information about authoring script packs, see [[Authoring-script-packs]].
