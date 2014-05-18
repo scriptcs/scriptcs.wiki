@@ -3,12 +3,12 @@
 [Wiki Home](https://github.com/scriptcs/scriptcs/wiki)
 
 ***
-
-- [[Package installation]]
-- [[Writing a script]]
-- [[Compiling (and caching) to a .dll ]]
-- [[Debugging a script]]
-- [[REPL]]
+-  Using scriptcs
+  - [[Package installation]]
+  - [[Writing a script]]
+  - [[Compiling (and caching) to a .dll ]]
+  - [[Debugging a script]]
+  - [[REPL]]
 - [[Script Packs]]
   - [[Script Packs master list]]
   - [[Authoring script packs]]
