@@ -11,9 +11,10 @@
 - [[Script Packs]]
   - [[Script Packs master list]]
   - [[Authoring script packs]]
-- [[Community posts]]
-- [[Presentations & talks]]
-- [[Screencasts]]
+- Community
+  - [[Community posts]]
+  - [[Presentations & talks]]
+  - [[Screencasts]]
 
 ***
 
