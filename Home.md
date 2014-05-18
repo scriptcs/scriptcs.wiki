@@ -8,7 +8,7 @@ Welcome to the scriptcs wiki!
 	- [Compiling (and caching) to a .dll](https://github.com/scriptcs/scriptcs/wiki/Compiling-%28and-caching%29-to-a-.dll)
 	- [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
 	- [REPL](https://github.com/scriptcs/scriptcs/wiki/REPL)
-- Script Packs
+- [[Script Packs]]
        - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
        - [Authoring script packs](https://github.com/scriptcs/scriptcs/wiki/Authoring-script-packs)
 - Community
