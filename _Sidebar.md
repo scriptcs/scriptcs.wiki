@@ -6,6 +6,7 @@
 
 - [[Package installation]]
 - [[Writing a script]]
+- [[Compiling (and caching) to a .dll ]]
 - [[Debugging a script]]
 - [[REPL]]
 - [[Script Packs]]
