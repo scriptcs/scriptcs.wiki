@@ -8,6 +8,7 @@
 - [[Writing a script]]
 - [[Debugging a script]]
 - [[REPL]]
+- [[Script Packs]]
 - [[Script Packs master list]]
 - [[Authoring script packs]]
 - [[Community posts]]
