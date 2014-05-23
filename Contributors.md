@@ -38,3 +38,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Paul Bouwer ([paulbouwer](https://github.com/paulbouwer))
  - Itzhak Kasovitch ([ikasovitch](https://github.com/ikasovitch))
  - Page Brooks ([pagebrooks](https://github.com/pagebrooks))
+ - Lukas Buhler ([lukebuehler](https://github.com/lukebuehler)) 
