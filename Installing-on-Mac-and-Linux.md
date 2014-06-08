@@ -4,7 +4,7 @@ scriptcs now works on Mono running on Windows, Mac or Linux!
 
 ## Building scriptcs from the command line
 
-* Clone the scriptcs repo: `git clone https://github.com/glennblock/scriptcs`
+* Clone the scriptcs repo: `git clone https://github.com/scriptcs/scriptcs`
 * Checkout the dev branch: `git checkout dev`
 * Change to the `scriptcs` folder where the repo was cloned to.
 * Run the build script: `sudo ./build.sh`. 
