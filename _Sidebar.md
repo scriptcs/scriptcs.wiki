@@ -3,6 +3,8 @@
 [Wiki Home](https://github.com/scriptcs/scriptcs/wiki)
 
 ***
+-  Install scriptcs
+  - [[Installing on Mac and Linux]]
 -  Using scriptcs
   - [[Package installation]]
   - [[Writing a script]]
