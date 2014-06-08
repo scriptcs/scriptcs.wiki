@@ -35,7 +35,7 @@ For convenience, add an alias in your .bash_profile for easily running scriptcs 
 alias scriptcs='mono ~/scriptcs/scriptcs.exe'
 ```
 
-Replace `~/scriptcs` with the location of the binaries. Now you can run a script directly:
+Replace `~/scriptcs` with the location of the binaries. Now you can run scriptcs directly:
 
 ```bash
 scriptcs start.csx
