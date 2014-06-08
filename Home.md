@@ -2,6 +2,8 @@ Welcome to the scriptcs wiki!
 
 ## Table of Contents
 
+- Installing scriptcs
+	- [Installing on Mac and Linux] (https://github.com/scriptcs/scriptcs/wiki/Installing-on-Mac-and-Linux)
 - Using scriptcs
 	- [Package installation](https://github.com/scriptcs/scriptcs/wiki/Package-installation)
 	- [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
