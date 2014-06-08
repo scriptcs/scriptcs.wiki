@@ -2,7 +2,7 @@
 
 scriptcs now works on Mono running on Windows, Mac or Linux!
 
-## Building scriptcs from the command line on *nix
+## Building scriptcs from the command line
 
 * Clone the scriptcs repo: `git clone https://github.com/glennblock/scriptcs`
 * Checkout the dev branch: `git checkout dev`
