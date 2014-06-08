@@ -7,8 +7,7 @@ scriptcs now works on Mono running on Windows, Mac or Linux!
 * Clone the scriptcs repo: `git clone https://github.com/glennblock/scriptcs`
 * Checkout the dev branch: `git checkout dev`
 * Change to the `scriptcs` folder where the repo was cloned to.
-* Set permissions on the build script: `chmod 777 ./build.sh`
-* Run the build script: `./build.sh`
+* Run the build script: `sudo ./build.sh`. 
 
 ## Building scriptcs from Xamarin Studio / Mono Develop
 
