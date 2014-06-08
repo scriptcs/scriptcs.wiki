@@ -1,4 +1,4 @@
-__Currently this applies only to the dev branch until our next official release_
+_Currently this applies only to the dev branch until our next official release_
 
 scriptcs now works on Mono running on Windows, Mac or Linux!
 
