@@ -23,7 +23,7 @@ scriptcs now works on Mono running on Windows, Mac or Linux!
 * Download the latest scriptcs build from the scriptcs nightly [feed] ( https://www.myget.org/gallery/scriptcsnightly)
 * Go to the folder where the file was downloaded ie `cd ~/Downloads` on Mac
 * `mkdir scriptcs`
-* `tar ../scriptcs-*.nupkg
+* `tar ../scriptcs-*.nupkg`
 * Copy all the files in the ./tools/scriptcs folder to your scriptcs installation folder.
 
 ## Running scriptcs from bash
