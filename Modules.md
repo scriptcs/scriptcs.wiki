@@ -14,7 +14,7 @@ A few examples of the kinds of things you can do with modules:
 As you can see modules are extremely powerful!
 
 #Installing 
-Modules are installed via nuget as packages. Unlike script packs, these packages are stored in a global location as they apply to scriptcs itself rather than to a particular script. To install a module you use the `-install` and `-g` parameters on scriptcs. 
+Modules are installed via NuGet as packages. Unlike script packs, these packages are stored in a global location as they apply to scriptcs itself rather than to a particular script. To install a module you use the `-install` and `-g` parameters on scriptcs. 
 
 ```
 scriptcs -install -g ScriptCs.MyModule
@@ -28,8 +28,8 @@ Here are the steps for authoring a module:
 
 * Create a new .NET 4.5 class library. Name it with the template ScriptCs.[ModuleName]Module i.e. `ScriptCs.MyModule`
 * Add scriptcs packages
-  * If you are going to derive from existing scriptcs services, add a nuget reference to the `ScriptCs.Hosting' package.
-  * Otherwise add a nuget reference to the `ScriptCs.Contracts` package.
+  * If you are going to derive from existing scriptcs services, add a NuGet reference to the `ScriptCs.Hosting' package.
+  * Otherwise add a NuGet reference to the `ScriptCs.Contracts` package.
 * Add additional packages
   * If your module will depend on other nuget packages, you should add them as nuget references.
 * Create a new class for the module. Name it with the template [ModuleName]Module.
