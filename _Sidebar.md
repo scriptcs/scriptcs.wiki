@@ -14,6 +14,8 @@
 - [[Script Packs]]
   - [[Script Packs master list]]
   - [[Authoring script packs]]
+- Modules
+  - [[Module overview | Modules]]
 - Community
   - [[Community posts]]
   - [[Presentations & talks]]
