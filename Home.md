@@ -13,6 +13,8 @@ Welcome to the scriptcs wiki!
 - [[Script Packs]]
        - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
        - [Authoring script packs](https://github.com/scriptcs/scriptcs/wiki/Authoring-script-packs)
+- Modules
+       - [Module overview](https://github.com/scriptcs/scriptcs/wiki/Modules)
 - Community
        - [List of community blog posts](https://github.com/scriptcs/scriptcs/wiki/Community-posts)
        - [Presentations & talks](https://github.com/scriptcs/scriptcs/wiki/Presentations-&-talks)
