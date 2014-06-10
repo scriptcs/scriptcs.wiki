@@ -11,7 +11,8 @@
   - [[Compiling (and caching) to a .dll ]]
   - [[Debugging a script]]
   - [[REPL]]
-- [[Script Packs]]
+- Script Packs
+  - [[Script Pack overview | Script Packs]]
   - [[Script Packs master list]]
   - [[Authoring script packs]]
 - Modules
