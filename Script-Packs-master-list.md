@@ -223,3 +223,11 @@ Script Pack that facilitates working with Redis through ServiceStack.Redis by [f
  - [Project site](https://github.com/filipw/ScriptCs.SsRedis)
 
    `scriptcs -install ScriptCs.SsRedis`
+
+### ScriptCs.Rebus
+A script pack for using messaging in scripts, by [madstt](https://github.com/madstt)
+
+ - [Nuget link](https://www.nuget.org/packages/ScriptCs.Rebus/)
+ - [Project site](https://github.com/madstt/ScriptCs.Rebus)
+
+   `scriptcs -install ScriptCs.Rebus`
