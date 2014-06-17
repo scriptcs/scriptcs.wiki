@@ -24,7 +24,7 @@ scriptcs -install -g ScriptCs.MyModule
 Specify which modules you want loaded at runtime with the `-modules` switch (`-M`) for short.
 
 ```batch
-scriptcs start.csx -modules "mymodule"
+scriptcs start.csx -modules mymodule
 ```
 
 #Authoring 
