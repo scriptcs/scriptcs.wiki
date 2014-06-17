@@ -21,7 +21,11 @@ scriptcs -install -g ScriptCs.MyModule
 ```
 
 #Loading 
-At runtime scriptcs will automatically discover, load and initialize modules. 
+Specify which modules you want loaded at runtime with the `-modules` switch (`-M`) for short.
+
+```batch
+scriptcs start.csx -modules "mymodule"
+```
 
 #Authoring 
 Here are the steps for authoring a module:
