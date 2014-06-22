@@ -17,7 +17,7 @@ As you can see modules are extremely powerful!
 Modules are installed via NuGet as packages. Unlike script packs, these packages are stored in a global location as they apply to scriptcs itself rather than to a particular script. To install a module you use the `-install` and `-g` parameters on scriptcs. 
 
 ```
-scriptcs -install -g ScriptCs.MyModule
+scriptcs -install ScriptCs.MyModule -g
 ```
 
 #Loading 
