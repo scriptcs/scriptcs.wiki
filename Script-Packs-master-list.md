@@ -231,3 +231,11 @@ A script pack for using messaging in scripts, by [madstt](https://github.com/mad
  - [Project site](https://github.com/madstt/ScriptCs.Rebus)
 
    `scriptcs -install ScriptCs.Rebus`
+
+### ScriptCs.BDDfy
+A script pack for project-less testing, by [k0stya](https://github.com/k0stya)
+
+ - [Nuget link](https://www.nuget.org/packages/ScriptCs.BDDfy/)
+ - [Project site](https://github.com/k0stya/ScriptCs.BDDfy)
+
+   `scriptcs -install ScriptCs.BDDfy`
