@@ -62,5 +62,5 @@ While developing a module, you will need to test it and may need to step through
 1. Add a bin folder underneath i.e. `Test/bin`
 1. Set the module project to compile to the bin folder you just created and build it. You can also copy the module directly into the bin folder.
 1. In the parent folder i.e `Test` run `scriptcs -modules [name]` subsituting name for the name of the module that was specified in the `[Module]` attribute.
-1. You module should load and execute. 
+1. Your module should load and execute. 
  
