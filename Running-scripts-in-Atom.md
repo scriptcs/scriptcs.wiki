@@ -27,13 +27,13 @@
 
     <kbd>Ctrl</kbd>+<kbd>N</kbd>
 
-    <kbd>Ctrl</kbd>+<kbd>S</kbd>
-
     `helloworld.csx`
 
 * Write code
 
     `Console.WriteLine("Hello World!");`
+
+    <kbd>Ctrl</kbd>+<kbd>S</kbd>
 
 * Run script
 
