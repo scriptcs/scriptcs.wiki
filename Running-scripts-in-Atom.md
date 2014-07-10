@@ -19,8 +19,6 @@
 
     <kbd>Ctrl</kbd>+<kbd>S</kbd>
 
-    <kbd>Ctrl</kbd>+<kbd>W</kbd>
-
 * Write script
 
     <kbd>Ctrl</kbd>+<kbd>N</kbd>
