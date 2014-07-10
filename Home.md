@@ -10,6 +10,7 @@ Welcome to the scriptcs wiki!
 	- [Compiling (and caching) to a .dll](https://github.com/scriptcs/scriptcs/wiki/Compiling-%28and-caching%29-to-a-.dll)
 	- [Debugging a script](https://github.com/scriptcs/scriptcs/wiki/Debugging-a-script)
 	- [REPL](https://github.com/scriptcs/scriptcs/wiki/REPL)
+        - [Running scripts in Atom](https://github.com/scriptcs/scriptcs/wiki/Running-scripts-in-Atom)
 - Script Packs
        - [Script Packs overview] (https://github.com/scriptcs/scriptcs/wiki/Script-Packs)
        - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
