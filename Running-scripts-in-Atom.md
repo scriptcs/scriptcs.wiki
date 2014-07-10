@@ -7,11 +7,9 @@
 
     `apm install language-csharp`
 
-* Run atom, opening the config file
+* Associate csx files with scriptcs
 
     `atom ~/.atom/config.cson`
-
-* Associate csx files with scriptcs
 
     ```
     'runner':
@@ -23,17 +21,15 @@
 
     <kbd>Ctrl</kbd>+<kbd>W</kbd>
 
-* New script
+* Write script
 
     <kbd>Ctrl</kbd>+<kbd>N</kbd>
-
-    `helloworld.csx`
-
-* Write code
 
     `Console.WriteLine("Hello World!");`
 
     <kbd>Ctrl</kbd>+<kbd>S</kbd>
+
+    `helloworld.csx`
 
 * Run script
 
