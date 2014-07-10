@@ -18,10 +18,7 @@
     `helloworld.csx`
 
 * Run script
-  * Mac
 
-    `<kbd>Cmd+R</kbd>`
+    (Mac) <kbd>Cmd+R</kbd>
 
-  * Windows
-
-    <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>, `Run` (select 'Runner: Run'), <kbd>Enter</kbd>
+    (Windows) <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>, `Run` (select 'Runner: Run'), <kbd>Enter</kbd>
