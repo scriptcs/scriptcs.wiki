@@ -17,6 +17,10 @@
 
     `helloworld.csx`
 
+* Write code
+
+    `Console.WriteLine("Hello World!");`
+
 * Run script
 
     (Mac) <kbd>Cmd+R</kbd>
