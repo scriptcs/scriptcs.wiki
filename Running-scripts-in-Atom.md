@@ -7,11 +7,25 @@
 
     `apm install language-csharp`
 
-* Run atom
+* Run atom, opening the config file
 
-    `atom`
+    `atom ~/.atom/config.cson`
 
-* Save script
+* Associate csx files with scriptcs
+
+    ```
+    'runner':
+      'extensions':
+        'csx': 'scriptcs'
+    ```
+
+    <kbd>Ctrl</kbd>+<kbd>S</kbd>
+
+    <kbd>Ctrl</kbd>+<kbd>W</kbd>
+
+* New script
+
+    <kbd>Ctrl</kbd>+<kbd>N</kbd>
 
     <kbd>Ctrl</kbd>+<kbd>S</kbd>
 
