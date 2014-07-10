@@ -11,6 +11,7 @@
   - [[Compiling (and caching) to a .dll ]]
   - [[Debugging a script]]
   - [[REPL]]
+  - [[Running scripts in Atom]]
 - Script Packs
   - [[Script Pack overview | Script Packs]]
   - [[Script Packs master list]]
