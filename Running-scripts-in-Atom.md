@@ -9,7 +9,13 @@
 
 * Associate csx files with scriptcs
 
-    `atom ~/.atom/config.cson`
+    `atom`
+
+    <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>
+
+    `config`
+
+    <kbd>Enter</kbd>
 
     ```
     'runner':
