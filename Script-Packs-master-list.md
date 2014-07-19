@@ -239,3 +239,12 @@ A script pack for project-less testing, by [k0stya](https://github.com/k0stya)
  - [Project site](https://github.com/k0stya/ScriptCs.BDDfy)
 
    `scriptcs -install ScriptCs.BDDfy`
+
+### ScriptCs.OctopusClient
+Octopus Deploy Client Script Pack for ScriptCs by [alfhenrik](https://github.com/alfhenrik)
+
+ - [Nuget link](http://www.nuget.org/packages/ScriptCs.OctopusClient)
+ - [Project site](https://github.com/alfhenrik/ScriptCs.OctopusClient)
+
+   `scriptcs -install ScriptCs.OctopusClient` or
+   `scriptcs -install ScriptCs.OctopusClient -pre`
