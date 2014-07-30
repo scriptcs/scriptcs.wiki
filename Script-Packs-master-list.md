@@ -248,3 +248,12 @@ Octopus Deploy Client Script Pack for ScriptCs by [alfhenrik](https://github.com
 
    `scriptcs -install ScriptCs.OctopusClient` or
    `scriptcs -install ScriptCs.OctopusClient -pre`
+
+### ScriptCs.ArcGIS
+A script pack for calling ArcGIS Server resources in scripts by [davetimmins](https://github.com/davetimmins)
+
+ - [Nuget link](http://www.nuget.org/packages/ScriptCs.ArcGIS)
+ - [Project site](https://github.com/davetimmins/ScriptCs.ArcGIS)
+
+   `scriptcs -install ScriptCs.ArcGIS`
+
