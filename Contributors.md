@@ -40,3 +40,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Page Brooks ([pagebrooks](https://github.com/pagebrooks))
  - Lukas Buhler ([lukebuehler](https://github.com/lukebuehler))
  - Ryan Rousseau ([ryanrousseau](https://github.com/ryanrousseau))
+ - Atif Aziz ([atifaziz](https://github.com/atifaziz))
