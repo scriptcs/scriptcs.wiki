@@ -13,7 +13,13 @@ The `install` command will also create a `packages.config` file if you don't hav
 	For example: 
 
 		scriptcs -install ServiceStack
-		
+
+ - if you want to install any prerelease packages, you have to include `-pre` switch
+
+	For example: 
+
+		scriptcs -install ScriptCs.Metrics 0.8.0.1-beta -pre
+
  - `scriptcs -install` (without package name) will look for the `packages.config` file located in the current execution directory, and install all the packages specified there. You only need to specify **top level** packages.
 
 For example, you might create the following `packages.config`:
