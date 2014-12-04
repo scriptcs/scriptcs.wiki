@@ -28,7 +28,7 @@ To use a Script Pack, install it from NuGet and use the scriptcs `Require<T>` me
 
 1. Create a new C# DLL project.
 1. Add a reference to the ScriptCs.Contracts NuGet package.
-1. Create the Script Pack Context by implementing `IScriptPackContext`. This class should have methods which will surface to the consumer of the script pack in their script. Context classes should always be designed in a lazy fashion. This means that they should not do any work on construction. They should wait until the consumer accesses one of the members. This type will be what the consumer provides as `T` to `Require<T>()` to load the script pack, so choose the name carefully. For example in the Web API script pack, the Context is called just `WebApi` to allow the consumer to do `Require<WebApi>()`. A common convention the community has adopted is to add the suffix Pack, i.e. ScriptCs.Nancy uses `NancyPack` for the context.
+1. Create the Script Pack Context by implementing `IScriptPackContext`. This class should have methods which will surface to the consumer of the Script Pack in their script. Context classes should always be designed in a lazy fashion. This means that they should not do any work on construction. They should wait until the consumer accesses one of the members. This type will be what the consumer provides as `T` to `Require<T>()` to load the script pack, so choose the name carefully. For example in the [Web API script pack] (https://github.com/scriptcs-contrib/scriptcs-webapi), the Context is called just `WebApi` to allow the consumer to do `Require<WebApi>()`. A common convention the community has adopted is to add the suffix Pack, i.e. ScriptCs.Nancy uses `NancyPack` for the context.
 1. Create the Script Pack itself. The easiest way to do this is by creating a class called `ScriptPack` that implements `ScriptPack<T>` where `T` is the context class. In the pack you can override the `Initialize` method and add logic to add imports or assembly references. You do this by accessing the members of the provided `IScriptPackSession` object. Don't worry about naming collisions, as the class will never be used directly by a consumer.
 1. Publish the package. The common convention here is the package name should be `ScriptCs.xxx` i.e. `ScriptCs.Nancy`.
 1. Another common convention is for the repo to use `scriptcs-xxx` as the name.
@@ -48,7 +48,7 @@ public class ScriptPack : ScriptPack<Adder> {
 
 ## Adding imports and references.
 
-The [Web API Script Pack] (https://github.com/scriptcs-contrib/scriptcs-webap) brings in additional assembly references and imports. Here is a snippet showing how it does this:
+The Web API Script Pack brings in additional assembly references and imports. Here is a snippet showing how it does this:
 
 ```csharp
 void IScriptPack.Initialize(IScriptPackSession session)
