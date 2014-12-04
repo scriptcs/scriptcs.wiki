@@ -70,9 +70,9 @@ void IScriptPack.Initialize(IScriptPackSession session)
 ## Exporting and Importing services
 Script Packs are discovered and instantiated using [MEF] (http://msdn.microsoft.com/en-us/library/dd460648%28v=vs.110%29.aspx). The `IScriptPack` interface which all packs implement is annotated with an `[InheritedExport]` attribute making all packs MEF parts which export `IScriptPack`
 
-This means that Script Packs can also import other contracts either from within the Script Pack or from other Script Packs. scriptcs also provides some common services that can also be injected. 
+This means that Script Packs can also import other contracts either from within the Script Pack or from other Script Packs. scriptcs also provides some common services that can also be injected. Beyond that, by injecting services you can make your packs easier to test, by allowing those services to be mockable.
 
-To allow services to be injected, you use property or constructor injection. Constructor Injection is the most common / preferred way so that will be covered here.
+To allow services to be injected, you use property or constructor injection. Constructor Injection is the most common / preferred way so that will be covered here. 
 
 1. Add a constructor to your `IScriptPack`
 1. Add an `[ImportingConstructor]` attribute to that constructor.
