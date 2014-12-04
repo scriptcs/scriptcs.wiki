@@ -67,6 +67,7 @@ void IScriptPack.Initialize(IScriptPackSession session)
     namespaces.ForEach(session.ImportNamespace);
 }
 ```
+As you can see, it is adding an assembly reference to `System.Net.Http` as well as importing common namespaces that will be needed by consumers. It is important that all namespaces for any types are exposed via the members of the Context class are added. For example, the Web API pack has a `Configure` method which accepts an `HttpConfiguration` param, thus the `System.Web.Http` namespace must be added, or the consumer calling it will fail unless they have added their own using statement.
 
 ## Exporting and Importing services
 Script Packs are discovered and instantiated using [MEF] (http://msdn.microsoft.com/en-us/library/dd460648%28v=vs.110%29.aspx). The `IScriptPack` interface which all packs implement is annotated with an `[InheritedExport]` attribute making all packs MEF parts which export `IScriptPack`
