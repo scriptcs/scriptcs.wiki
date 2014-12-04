@@ -35,7 +35,7 @@ To use a Script Pack, install it from NuGet and use the scriptcs `Require<T>` me
 1. Another common convention is for the repo to use `scriptcs-xxx` as the name.
 
 ### Example
-Below you can see how to implement the simple Adder example shown earlier. In this case there are no using statements or references so the pack itself is
+Below you can see how to implement the simple Adder example shown earlier. In this case there are no using statements or references so the pack itself is empty.
 
 ```csharp
 public class Adder : IScriptPackContext {
