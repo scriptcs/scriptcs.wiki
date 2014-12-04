@@ -2,6 +2,7 @@ Script Packs allow you to bootstrap the environment for new scripts, further red
 
 # Features
 
+1. Are deployed as NuGet packages which are automatically discovered.
 1. Provide a more script friendly API for working with a framework.
 1. Can inject assembly references into the consuming script.
 1. Can inject using statements for common namespaces.
