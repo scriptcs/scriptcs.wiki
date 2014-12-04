@@ -45,6 +45,7 @@ public class Adder : IScriptPackContext {
 
 public class ScriptPack : ScriptPack<Adder> {
 }
+```
 
 ## Adding imports and references.
 
