@@ -83,7 +83,7 @@ To allow services to be injected, you use property or constructor injection. Con
 1. Make sure to save references to the imported contracts within class members so that they can be accessed later.
 1. Make sure any parts that are being imported either are annotated with an `[Export]` attribute, custom Export attribute, or that they implement an interface that is annotated with `[InheritedExport]`
 
-# Example
+### Example
 
 The Web API Script Pack injects services in its constructor:
 
