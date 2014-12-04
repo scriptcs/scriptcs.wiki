@@ -68,7 +68,7 @@ void IScriptPack.Initialize(IScriptPackSession session)
 ```
 
 ## Exporting and Importing services
-Script Packs are discovered and instantiated using [MEF] (http://msdn.microsoft.com/en-us/library/dd460648%28v=vs.110%29.aspx). `IScriptPack` is annotated with an `[InheritedExport]` attribute making all packs MEF parts which export `IScriptPack`
+Script Packs are discovered and instantiated using [MEF] (http://msdn.microsoft.com/en-us/library/dd460648%28v=vs.110%29.aspx). The `IScriptPack` interface which all packs implement is annotated with an `[InheritedExport]` attribute making all packs MEF parts which export `IScriptPack`
 
 This means that Script Packs can also import other contracts either from within the Script Pack or from other Script Packs. scriptcs also provides some common services that can also be injected. 
 
@@ -102,7 +102,6 @@ public class ControllerTypeManager : IControllerTypeManager
   ...
 }
 ```
-
 Though in this example, the `IControllerTypeManager` export is within the Script Pack itself, it does not have to be. You can have parts provided in extension NuGet packages which are installed along with the pack they are extending. scriptcs will automatically discover them and make them available as exports.
 
 For the list of script packs, see the [[Script Packs master list ]].
