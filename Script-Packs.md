@@ -1,4 +1,4 @@
-Script Packs allow you to bootstrap the environment for new scripts, further reducing the amount of code necessary to take advantage of your favorite C# frameworks. For more background on why Script Packs were created, see [here] (http://codebetter.com/glennblock/2013/05/14/scripting-ease-with-script-packs/)
+Script Packs allow you to bootstrap the environment for new scripts, further reducing the amount of code necessary to take advantage of your favorite C# frameworks. For more background on why Script Packs were created / needed, see [here] (http://codebetter.com/glennblock/2013/05/14/scripting-ease-with-script-packs/).
 
 # Features
 
