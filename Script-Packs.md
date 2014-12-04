@@ -96,7 +96,7 @@ public ScriptPack(ILog logger, IControllerTypeManager typeManager)
 }
 ```
 
-`ILog` is a logging contract provided by scritpcs itself to allow writing to the scriptcs log infrastructure. `IControllerTypeManager` however is a part that is exported within the script pack itself. 
+`ILog` is a logging service provided by the scriptcs host itself to allow writing to the scriptcs log infrastructure. `IControllerTypeManager` however is a part that is exported within the script pack. 
 
 ```csharp
 [Export(typeof(IControllerTypeManager))]
