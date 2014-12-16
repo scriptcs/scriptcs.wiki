@@ -41,3 +41,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Lukas Buhler ([lukebuehler](https://github.com/lukebuehler))
  - Ryan Rousseau ([ryanrousseau](https://github.com/ryanrousseau))
  - Atif Aziz ([atifaziz](https://github.com/atifaziz))
+ - Jamie Humphries ([jamiehumphries](https://github.com/jamiehumphries))
