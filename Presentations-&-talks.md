@@ -52,3 +52,11 @@
  - Brisbane Azure User Group
  - [@pbouwer](http://www.twitter.com/pbouwer)
  - [slides](https://speakerdeck.com/paulbouwer/love-at-first-site-scriptcs-and-waml)
+
+### ScriptCS For Business and Pleasure
+ - 15 December 2014
+ - [Cleveland C#/VB.Net Special Interest Group](http://www.clevelanddotnet.info/)
+ - [@DavidPerish](http://twitter.com/DavidPerish)
+ - [Slides](http://www.slideshare.net/DavidLeePerish/script-cs-for-business-and-pleasure)
+ - [GitHub](https://github.com/dperish/ScriptCS.SpeakR)
+ - [NuGet](https://www.nuget.org/packages/ScriptCS.SpeakR/)
