@@ -201,7 +201,7 @@ Script pack for self-hosting SignalR in a script by [MartinDoms](https://github.
    `Install-Package ScriptCs.SignalR`
 
 ### ScriptCS.SpeakR
-Provides simple speech capabilities to you scripts by [David Perish](https://github.com/dperish) 
+Provides simple speech capabilities to your scripts, by [David Perish](https://github.com/dperish) 
 
   - [NuGet link](https://www.nuget.org/packages/ScriptCS.SpeakR)
   - [Project site](https://github.com/dperish/ScriptCS.SpeakR)
