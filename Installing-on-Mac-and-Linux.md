@@ -25,7 +25,7 @@ scriptcs now works on Mono running on Windows, Mac or Linux!
 * Go to the folder where the file was downloaded ie `cd ~/Downloads` on Mac
 * `mkdir scriptcs`
 * `cd scriptcs`
-* `tar -xf ../scriptcs-*.nupkg`
+* `tar -xf ../scriptcs*.nupkg`
 * Copy all the files in the ./tools/scriptcs folder to your scriptcs installation folder.
 * Now you can, optionally move the `scriptcs`-folder to some more convenient location. Move it to the root for example (`mv scriptcs ~`)  
 
