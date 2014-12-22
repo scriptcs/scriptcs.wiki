@@ -31,7 +31,7 @@ scriptcs now works on Mono running on Windows, Mac or Linux!
 ## Running scriptcs from bash
 To run scriptcs you must use the mono command, i.e. `mono scriptcs.exe start.csx`. 
 
-For convenience, add an alias in your ~/.bash_profile for easily running scriptcs i.e:
+For convenience, add an alias in your `~/.bash_profile` for easily running scriptcs i.e:
 
 ```bash
 alias scriptcs='mono ~/scriptcs/scriptcs.exe'
