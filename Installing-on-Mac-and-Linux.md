@@ -26,8 +26,7 @@ scriptcs now works on Mono running on Windows, Mac or Linux!
 * `mkdir scriptcs`
 * `cd scriptcs`
 * `tar -xf ../scriptcs*.nupkg`
-* Copy all the files in the ./tools/scriptcs folder to your scriptcs installation folder.
-* Now you can, optionally move the `scriptcs`-folder to some more convenient location. Move it to the root for example (`mv scriptcs ~`)  
+* Copy all the files in the `./tools/scriptcs` folder to your scriptcs installation folder. For example, to copy it to a new `scriptcs` folder in the root go `cp -rf ./tools/scriptcs ~`
 
 ## Running scriptcs from bash
 To run scriptcs you must use the mono command, i.e. `mono scriptcs.exe start.csx`. 
