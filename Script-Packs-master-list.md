@@ -206,6 +206,8 @@ Provides simple speech capabilities to your scripts, by [David Perish](https://g
   - [NuGet link](https://www.nuget.org/packages/ScriptCS.SpeakR)
   - [Project site](https://github.com/dperish/ScriptCS.SpeakR)
 
+  `scriptcs -install ScriptCS.SpeakR` 
+
 ### ScriptCs.Octokit
 Octokit.net Script Pack for ScriptCs by [alfhenrik](https://github.com/alfhenrik)
 
