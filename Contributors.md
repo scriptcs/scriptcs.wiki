@@ -1,5 +1,6 @@
 We would like to say big thanks to all the contributors to **scriptcs**!
 
+ - Stone Gislason ([ztone](https://github.com/ztone))
  - Paul Stovell ([PaulStovell](https://github.com/PaulStovell))
  - Paul Shmakov ([paul-sh](https://github.com/paul-sh))
  - Kristian Hellang ([khellang](https://github.com/khellang))
@@ -43,4 +44,3 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Atif Aziz ([atifaziz](https://github.com/atifaziz))
  - Jamie Humphries ([jamiehumphries](https://github.com/jamiehumphries))
  - Travis Illig ([tillig](https://github.com/tillig))
- - Stone Gislason ([ztone](https://github.com/ztone))
