@@ -59,7 +59,7 @@ For example:
 
 If you don't want to to install by packages name, but rather by using `packages.config`, that's obviously fine too - as long as the packages get installed into the `packages` folder. However, you should be aware that `nuget.exe` does not download dependencies when installing against `packages.config` (contrary to the built in `scriptcs -install`) - therefore, you need to specify all packages and their dependencies explicitly. 
 
-For this reason, when you choose to use `packages.confg`, we recommend you use `scriptcs -install` instead of `nuget.exe`.
+For this reason, when you choose to use `packages.config`, we recommend you use `scriptcs -install` instead of `nuget.exe`.
 
 ## Generating packages.config
 
