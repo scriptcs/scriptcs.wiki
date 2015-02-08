@@ -23,7 +23,7 @@ A developer wants to implement a Calculator script pack. It offers functions lik
 
 She authors the following script:
 
-```csharp```
+```csharp
 //CalculatorPack.csx
 public double Add(double a, double b) {
   ...
