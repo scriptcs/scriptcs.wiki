@@ -51,7 +51,8 @@ She tests out her script by using #load in the REPL and it appears to work fine.
 ```
 \CalculatorPack
   \Content
-    CalculatorPack.csx
+    \scriptcs
+      CalculatorPack.csx
 ```
 
 Next she creates ScriptCs.Calculator.nuspec for her package specifying the required package details, i.e. name: `ScriptCs.Calculator` , version: `0.1`, etc. Her package has no dependencies so all that is necessary is the top-level information.
@@ -88,6 +89,13 @@ She goes back to her app folder and does `scriptcs -install` which updates the p
 Next she reruns her test app and is happy to see the log4net entries show up in the log file.
 
 # Design
+# Authoring
+Scripted script packs are normal scriptcs csx files, they support #load, #r, custom directives and require. One key constraint, it must have an "entry" level script which uses the convention [Name]Pack.csx i.e. CalculatorPack.csx. This is the main entry point for the script pack.
+
+# Packaging
+Script packs are packaged up as NuGet packages. scripts must be placed in the Content/scriptcs folder.
+
+
 
 
  
