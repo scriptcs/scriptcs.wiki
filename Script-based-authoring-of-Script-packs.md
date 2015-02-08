@@ -89,13 +89,59 @@ She goes back to her app folder and does `scriptcs -install` which updates the p
 Next she reruns her test app and is happy to see the log4net entries show up in the log file.
 
 # Design
-# Authoring
+## Authoring
 Scripted script packs are normal scriptcs csx files, they support #load, #r, custom directives and require. One key constraint, it must have an "entry" level script which uses the convention [Name]Pack.csx i.e. CalculatorPack.csx. This is the main entry point for the script pack.
 
-# Packaging
-Script packs are packaged up as NuGet packages. scripts must be placed in the Content/scriptcs folder.
+## Packaging
+Script packs are packaged up as NuGet packages. scripts must be placed in the Content/scriptcs folder within the pacakage.
 
+## Discovery / Loading
+Script packs will be discovered during the package loading phase of scriptcs. scriptcs will look for any packages that have a /Content/scriptcs folder and will automatically grab all the scripts. These scripts will all be merged into the main script that scriptcs executes. This provides several benefits:
 
+* Roslyn does not have to be invoked additionally for each scripted pack.
+* They can be cached as they naturally work with the existing caching infra.
+* No need for Require<T> as the script is just present.
+* This also means packs can depend on each other.
+
+One key constraint this introduces is that binary script packs cannot depend on scripted script packs. This might be able to be addressed in the future.
+
+## Scoping / Containment
+One key challenge with this approach is it could make naming collisions likely. Also there is an issue of scoping. In the .NET proper world, namespaces would be a way to achieve this, but in Roslyn this is not a possibility as you can't have namespaces in script as they execute within an outer class.
+
+To remove collisions and introduce some form of containment, we will use an outer class. For each script pack, all of it's contents will automatically be wrapped in a pack class. The name for the class will be the Script pack name that was supplied in the entry csx. 
+
+Using the CalculatorPack example the code will be embedded in a CalculatorPack class.
+
+```csharp
+public class CalculatorPack {
+  public double Add(double a, double b) {
+    ...
+  }
+
+  public double Subtract(double a, double b) {
+    ...
+  }
+
+  public double Multiple(double a, double b) {
+    ...
+  }
+
+  public double Divide(double a, double b) {
+    ...
+  }
+}
+```
+
+### Lifting of directives and usings
+One challenge with this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it. As we are wrapping the entire contents of the pack, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
+
+There's a few options here:
+
+1 Add an option to the file processor to allow nested usings and directives. When we process the script we will enable this option.
+1 Add an extra parsing step which pulls out usings and directives and ensures they are outside the wrapped class.
+1 Create a dummy file which #loads the script just to get it to be processed. This 
+
+The last option may turn out to be the cheapest and fastest way to do this.
 
 
  
