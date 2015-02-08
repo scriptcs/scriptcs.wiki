@@ -133,7 +133,7 @@ public class CalculatorPack {
 ```
 
 ### Lifting of directives and usings
-One challenge with this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it. As we are wrapping the entire contents of the pack, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
+One challenge with this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it (using the processor). As we are wrapping the entire contents of the pack, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
 
 There's a few options here:
 
