@@ -17,6 +17,8 @@ Offer an experience for packaging reusable scripts as packages i.e. scripted scr
 * It should support the same execution guarantees as script packs do today
  * Functions are lazy / not executed until they are needed
  * Functions are isolated / do not conflict with similarly named functions in other script packs
+* It should feel more natural for C# developers
+ * No need for Require<T>()
 
 # Scenarios 
 ## Authoring a basic script pack 
