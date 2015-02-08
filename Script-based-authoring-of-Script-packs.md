@@ -18,8 +18,9 @@ Offer an experience for packaging reusable scripts as packages i.e. scripted scr
  * Functions are lazy / not executed until they are needed
  * Functions are isolated / do not conflict with similarly named functions in other script packs
 
-# Example
-A developer wants to implement a Calculator script pack. It offers functions like Add, Subtract, Multiply and Divide.
+# Walkthroughs
+## Authoring a basic script pack 
+Priya wants to implement a Calculator script pack. It offers functions like Add, Subtract, Multiply and Divide.
 
 She authors the following script:
 
@@ -43,7 +44,43 @@ public double Divide(double a, double b) {
 
 ```
 
-She tests out her script 
+She tests out her script by using #load in the REPL and it appears to work fine. Now she is ready to package up her script so it can be shared. She creates the following simple folder structure. 
+
+```
+\CalculatorPack
+  \Content
+    CalculatorPack.csx
+```
+
+Next she creates ScriptCs.Calculator.nuspec for her package specifying the required package details, i.e. name: `ScriptCs.Calculator` , version: `0.1`, etc. Her package has no dependencies so all that is necessary is the top-level information.
+
+Using `nuget.exe` she creates her package `ScriptCs.Calculator.0.1.0.nupkg` then copies to a folder on her local machine which she has added as one of her NuGet package sources.
+
+Now that the package is ready to test, she goes to a new folder to create her test app. First she installs the package. `scriptcs -install -pre ScriptCs.Calculator`
+
+Next she creates a `start.csx` file which will use the calculator.
+
+```csharp
+var calc = new CalculatorPack();
+var result = calc.Add(5,2);
+```
+
+## Adding a library reference
+Priya realizes that she add some logging to her calculator:
+
+She goes to her nuspec and adds a reference to a the log4net script pack, `ScriptCs.Log4Net` (Note this library does not exist and its dependencies. Next she then updates her `CalculatorPack.csx` file using Require<T> to get the package:
+
+```csharp
+var logger = Require<Log4Net>();
+```
+
+Priya configures log4Net to write to a file, and then adds a bunch of log entries throughout her code. Next she creates a new package and puts it into her local folder which she installed from before.
+
+She goes back to her app folder and does `scriptcs -install` which updates the package and which pulls in the log4Net pack and its dependencies.
+
+Next she reruns her test app and is happy to see the log4net entries show up in the log file.
+
+
 
  
 
