@@ -139,9 +139,9 @@ There's a few options here:
 
 1. Add an option to the file processor to allow nested usings and directives. When we process the script we will enable this option.
 1. Add an extra parsing step which pulls out usings and directives and ensures they are outside the wrapped class.
-1. Create a dummy file which #loads the script just to get it to be processed. This 
+1. Create a dummy file which #loads the script just to get it to be processed. This should require no change to the parser.
 
-The last option may turn out to be the cheapest and fastest way to do this.
+Option 3 appears to be the easiest way to do this.
 
 
  
