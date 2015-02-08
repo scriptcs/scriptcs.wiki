@@ -4,7 +4,11 @@ One of the key features of scripts today is that it allows you to author [Script
 The biggest downside of script packs is the authoring. Script packs today are .NET assemblies, this means you have to open an IDE, create a C# project, and then implement a bunch of interfaces in order to create your pack. This adds significant complexity as compared to the simplicity of writing a scriptcs "app" i.e. a set of csx scripts and a packages.config
 
 # Proposal
-Offer an experience for authoring script packs as scripts. The experience should be as close as possible to authoring a scriptcs "app" today. One significant difference is that the script is designed to be directly consumed by an app and it offers an API.
+Offer an experience for authoring script packs as scripts:
 
+* The experience should be as close as possible to authoring a scriptcs "app" today with one significant difference is that the script is designed to be directly consumed by an app and it offers an API. 
+* It should be far simpler than authoring script packs today:
+ * No csproj is required, only scripts 
+ * No need to implement an `IScriptPack` or `IScriptPackContext`
 
 
