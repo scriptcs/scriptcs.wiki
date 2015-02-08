@@ -63,6 +63,7 @@ Next she creates a `start.csx` file which will use the calculator.
 ```csharp
 //no require necessary for this, it is present.
 var calc = new CalculatorPack();
+
 var result = calc.Add(5,2);
 Console.WriteLine(result);
 ```
