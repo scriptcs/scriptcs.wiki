@@ -18,7 +18,7 @@ Offer an experience for packaging reusable scripts as packages i.e. scripted scr
  * Functions are lazy / not executed until they are needed
  * Functions are isolated / do not conflict with similarly named functions in other script packs
 
-# Walkthroughs
+# Scenarios 
 ## Authoring a basic script pack 
 Priya wants to implement a Calculator script pack. It offers functions like Add, Subtract, Multiply and Divide.
 
@@ -85,6 +85,7 @@ She goes back to her app folder and does `scriptcs -install` which updates the p
 
 Next she reruns her test app and is happy to see the log4net entries show up in the log file.
 
+# Design
 
 
  
