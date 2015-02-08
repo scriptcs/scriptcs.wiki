@@ -61,9 +61,13 @@ Now that the package is ready to test, she goes to a new folder to create her te
 Next she creates a `start.csx` file which will use the calculator.
 
 ```csharp
+//no require necessary for this, it is present.
 var calc = new CalculatorPack();
 var result = calc.Add(5,2);
+Console.WriteLine(result);
 ```
+
+Priya runs the "app" and is happy to see it compiles successfully and runs.
 
 ## Adding a library reference
 Priya realizes that she add some logging to her calculator:
