@@ -108,7 +108,7 @@ Script packs will be discovered during two phases.
  * File IO is minimized at runtime as the script packages have already been processed.
  * Roslyn does not have to be invoked additionally for each scripted pack.
 * They can be cached as they naturally work with the existing caching infra.
-* No need for Require<T> as the script is just present.
+* No need for Require<T> as the script is already present.
 * This also means packs can depend on each other.
 
 One key constraint this introduces is that binary script packs cannot depend on scripted script packs. This might be able to be addressed in the future.
