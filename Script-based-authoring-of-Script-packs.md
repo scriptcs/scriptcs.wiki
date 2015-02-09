@@ -105,8 +105,8 @@ Script packs will be discovered during two phases.
  This model provides several benefits:
 
 * Runtime execution should be fast.
- ** File IO is minimized at runtime as the script packages have already been processed.
- ** Roslyn does not have to be invoked additionally for each scripted pack.
+ * File IO is minimized at runtime as the script packages have already been processed.
+ * Roslyn does not have to be invoked additionally for each scripted pack.
 * They can be cached as they naturally work with the existing caching infra.
 * No need for Require<T> as the script is just present.
 * This also means packs can depend on each other.
