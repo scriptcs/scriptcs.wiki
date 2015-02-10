@@ -76,17 +76,17 @@ Priya runs the "app" and is happy to see it compiles successfully and runs.
 ## Adding a library reference
 Priya realizes that she add some logging to her calculator:
 
-She goes to her nuspec and adds a reference to a the log4net script pack, `ScriptCs.Log4Net` (Note this library does not exist and its dependencies. Next she then updates her `CalculatorPack.csx` file using Require<T> to get the package:
+She goes to her nuspec and adds a reference to a the Logger script pack, `ScriptCs.Logger.ScriptPack` and its dependencies. Next she then updates her `CalculatorPack.csx` file using Require<T> to get the package:
 
 ```csharp
-var logger = Require<Log4Net>();
+var logger = Require<Logger>();
 ```
 
-Priya configures log4Net to write to a file, and then adds a bunch of log entries throughout her code. Next she creates a new package and puts it into her local folder which she installed from before.
+Priya then adds a bunch of log entries throughout her code. Next she creates a new package and puts it into her local folder which she installed from before.
 
-She goes back to her app folder and does `scriptcs -install` which updates the package and which pulls in the log4Net pack and its dependencies.
+She goes back to her app folder and does `scriptcs -install` which updates the package and which pulls in the logger pack and its dependencies.
 
-Next she reruns her test app and is happy to see the log4net entries show up in the log file.
+Next she reruns her test app and is happy to see the log entries showing up.
 
 # Design
 ## Authoring
