@@ -82,7 +82,7 @@ She goes to her nuspec and adds a reference to a the Logger script pack, `Script
 Logger logger = Require<Logger>();
 ```
 
-_Note_: `var` cannot be used here for the logger this is code that will be sitting in a wrapper class so it cannot be loose code. The above code sets a class level private field logger. `Require<T>` in this context is a static method on the wrapper class.
+_Note_: `var` cannot be used here for the logger this is code that will be sitting in a wrapper class so it cannot be loose code. The above code sets a class level private field logger. `Require<T>` in this context is a static method on the wrapper class. See the section "Scoping / Containment" below for more on the wrapper.
 
 Priya then adds a bunch of log entries throughout her code. Next she creates a new package and puts it into her local folder which she installed from before. For example this is the Add method:
 
