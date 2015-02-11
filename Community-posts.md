@@ -1,3 +1,7 @@
+## New
+
+* [Using scriptcs to automate release notes](http://sbedford.github.io/git-jira-releasenotes/) - Sean Bedford talks about how he wrote a script which talks to JIRA and pulls down closed issues to then create release notes.
+
 ## General
 
 * [scriptcs - Living on the edge in C# without a project on the wings of Rosyln and Nuget] (http://codebetter.com/glennblock/2013/02/28/scriptcs-living-on-the-edge-in-c-without-a-project-on-the-wings-of-roslyn-and-nuget/) - Where scriptcs came from.
@@ -21,6 +25,8 @@
 * [Using scriptcs to solve simple scripting problems] (http://iamnotmyself.com/2013/04/24/using-scriptcs-to-solve-simple-scripting-problems/) - Bobby Johnson blogs on using scriptcs for simple file automation tasks.
 
 * [Extract Pages from a PDF Using Scriptcs](http://adamralph.com/2013/07/06/extract-pages-from-a-pdf-with-scriptcs/) - Adam Ralph shows how to quickly extract specific pages from a PDF document using a small  scriptcs script.
+
+* [Using scriptcs to automate release notes](http://sbedford.github.io/git-jira-releasenotes/) - Sean Bedford talks about how he wrote a script which talks to JIRA and pulls down closed issues to then create release notes.
 
 ## REPL
 
