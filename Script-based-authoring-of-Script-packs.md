@@ -143,13 +143,7 @@ public class CalculatorPack {
 ### Lifting of directives and usings
 One challenge with this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it (using the processor). As we are wrapping the entire contents of the pack, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
 
-There's a few options here:
-
-1. Add an option to the file processor to allow nested usings and directives. When we process the script we will enable this option.
-1. Add an extra parsing step which pulls out usings and directives and ensures they are outside the wrapped class.
-1. Create a dummy file which #loads the script just to get it to be processed. This should require no change to the parser. Though there may be a little work to get the wrapping to properly work.
-
-Option 3 appears to be the easiest way to do this. 
+The way this will be addressed is to walk through all package scripts and pass them through the pre-processor. As each script is processed it will be appended into a script in memory, while all the usings are saved. After all files are processed then the usings will be appended at the top of the file. 
 
 
  
