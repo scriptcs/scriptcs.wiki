@@ -102,7 +102,9 @@ Next she reruns her test app and is happy to see the log entries showing up.
 Scripted script packs are normal scriptcs csx files, they support #load, #r, custom directives and require. One key constraint, it must have an "entry" level script which uses the convention [Name]Pack.csx i.e. CalculatorPack.csx. This is the main entry point for the script pack.
 
 ## Packaging
-Script packs are packaged up as NuGet packages. scripts must be placed in the Content/scriptcs folder within the package. All files must be added explicitly to the nuspec as in the example below:
+Script packs are packaged up as NuGet packages. scripts must be placed in the Content/scriptcs folder within the package. All files must be added explicitly to the nuspec. Any package dependencies should be added as for a normal package. The dependencies can be standard packages, packages containing traditional script packs, or other script based packages.
+
+Below is an example NuSpec for the Caclulator pack. It contains 2 csx files as well as a dependency on the ScriptCs.Logger.ScriptPack package which is a standard script pack.
 
 ```xml
 <?xml version="1.0"?>
