@@ -84,7 +84,14 @@ Logger logger = Require<Logger>();
 
 _Note_: `var` cannot be used here for the logger this is code that will be sitting in a wrapper class so it cannot be loose code. The above code sets a class level private field logger. `Require<T>` in this context is a static method on the wrapper class.
 
-Priya then adds a bunch of log entries throughout her code. Next she creates a new package and puts it into her local folder which she installed from before.
+Priya then adds a bunch of log entries throughout her code. Next she creates a new package and puts it into her local folder which she installed from before. For example this is the Add method:
+
+```csharp
+public double Add(double a, double b) {
+  logger.Info(String.Format("Adding {0} + {1}", a, b));
+  return a+b;
+}
+```
 
 She goes back to her app folder and does `scriptcs -install` which updates the package and which pulls in the logger pack and its dependencies.
 
