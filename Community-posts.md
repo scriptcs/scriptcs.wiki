@@ -1,4 +1,4 @@
-## New
+## **New**
 
 * [Using scriptcs to automate release notes](http://sbedford.github.io/git-jira-releasenotes/) - Sean Bedford talks about how he wrote a script which talks to JIRA and pulls down closed issues to then create release notes.
 
