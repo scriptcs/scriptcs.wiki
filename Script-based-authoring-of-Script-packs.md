@@ -118,7 +118,7 @@ One key constraint this introduces is that binary script packs cannot depend on 
 ## Scoping / Containment
 One key challenge with this approach is it could make naming collisions likely. Also there is an issue of scoping. In the .NET proper world, namespaces would be a way to achieve this, but in Roslyn this is not a possibility as you can't have namespaces in script as they execute within an outer class.
 
-To remove collisions and introduce some form of containment, we will use an outer class. For each script pack, all of it's contents will automatically be wrapped in a pack class. The name for the class will be the Script pack name that was supplied in the entry csx. 
+To remove collisions and introduce some form of containment, we will use an outer class. For each script pack, all of it's contents will automatically be wrapped in a pack class. The name for the class will be the Script pack name that was supplied in the entry csx minus "Pack".
 
 Using the CalculatorPack example the code will be embedded in a Calculator class.
 
