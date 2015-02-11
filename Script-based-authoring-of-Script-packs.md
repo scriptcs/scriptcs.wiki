@@ -65,7 +65,7 @@ Next she creates a `start.csx` file which will use the calculator.
 
 ```csharp
 //no require necessary for this, it is present.
-var calc = new CalculatorPack();
+var calc = new Calculator();
 
 var result = calc.Add(5,2);
 Console.WriteLine(result);
@@ -79,8 +79,10 @@ Priya realizes that she add some logging to her calculator:
 She goes to her nuspec and adds a reference to a the Logger script pack, `ScriptCs.Logger.ScriptPack` and its dependencies. Next she then updates her `CalculatorPack.csx` file using Require<T> to get the package:
 
 ```csharp
-var logger = Require<Logger>();
+Logger logger = Require<Logger>();
 ```
+
+_Note_: `var` cannot be used here for the logger this is code that will be sitting in a wrapper class so it cannot be loose code. The above code sets a class level private field logger. `Require<T>` in this context is a static method on the wrapper class.
 
 Priya then adds a bunch of log entries throughout her code. Next she creates a new package and puts it into her local folder which she installed from before.
 
@@ -118,10 +120,10 @@ One key challenge with this approach is it could make naming collisions likely. 
 
 To remove collisions and introduce some form of containment, we will use an outer class. For each script pack, all of it's contents will automatically be wrapped in a pack class. The name for the class will be the Script pack name that was supplied in the entry csx. 
 
-Using the CalculatorPack example the code will be embedded in a CalculatorPack class.
+Using the CalculatorPack example the code will be embedded in a Calculator class.
 
 ```csharp
-public class CalculatorPack {
+public class Calculator : PackageScriptWrapper {
   public double Add(double a, double b) {
     ...
   }
@@ -139,6 +141,8 @@ public class CalculatorPack {
   }
 }
 ```
+
+`PackageScriptWrapper` is a base class for the wrapper. It's main purpose is to surface up a static `Require<T>` method which the script can use to get access to script packs.
 
 ### Lifting of directives and usings
 One challenge with this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it (using the processor). As we are wrapping the entire contents of the pack, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
