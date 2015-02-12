@@ -176,7 +176,7 @@ public class Calculator : PackageScriptWrapper {
 `PackageScriptWrapper` is a base class for the wrapper. It's main purpose is to surface up a static `Require<T>` method which the script can use to get access to script packs.
 
 ### Lifting of directives and usings
-One challenge with this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it (using the processor). As we are wrapping the entire contents of the pack, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
+A challenge posed by this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it (using the processor). As we are wrapping the entire contents of the pack, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
 
 The way this will be addressed is to walk through all package scripts and pass them through the pre-processor. As each script is processed it will be appended into a script in memory, while all the usings are saved. After all files are processed then the usings will be appended at the top of the file. 
 
