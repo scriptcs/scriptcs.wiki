@@ -6,7 +6,7 @@ The biggest downside of Script Packs is the authoring. Script Packs today are .N
 If the experience is greatly simplified, we believe this will pave the way for the scriptcs ecosystem to really blossom.
 
 # Proposal
-Offer an experience for packaging reusable Script Libraries as packages.
+Offer an experience for creating reusable Script Libraries. That is APIs as scripts which can be published as packages and consumed in scriptcs similar to any other NuGet package.
 
 * The experience should be as close as possible to authoring a scriptcs "app" today with one significant difference is that the script is designed to be directly consumed by an app and it offers an API. 
 * It should be far simpler than authoring Script Packs today:
