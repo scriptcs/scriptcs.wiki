@@ -20,6 +20,14 @@ Offer an experience for packaging reusable scripts as packages i.e. scripted scr
 * It should feel more natural for C# developers
  * No need for `Require<T>()` to pull in the script. If you install it, you can new it up.
 
+# Goals for the initial release
+* Support C# scripts
+* Support dependencies on other packages and script packs
+
+# Non goals for the initial release
+* Support custom engines
+* Support languages other than C#
+
 # Scenarios 
 ## Authoring a basic script pack 
 Priya wants to implement a Calculator script pack. It offers functions like Add, Subtract, Multiply and Divide.
