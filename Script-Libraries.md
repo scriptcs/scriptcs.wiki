@@ -29,8 +29,8 @@ Offer an experience for creating reusable Script Libraries. That is APIs as scri
 * Support languages other than C#
 
 # Scenarios 
-## Authoring a basic script pack 
-Priya wants to implement a Calculator script pack. It offers functions like Add, Subtract, Multiply and Divide.
+## Authoring a basic Script Library 
+Priya wants to implement a Calculator library. It offers functions like Add, Subtract, Multiply and Divide.
 
 She authors the following script:
 
@@ -107,12 +107,12 @@ Next she reruns her test app and is happy to see the log entries showing up.
 
 # Design
 ## Authoring
-Scripted script packs are normal scriptcs csx files, they support #load, #r, custom directives and require. One key constraint, it must have an "entry" level script which uses the convention [Name]Main.csx i.e. CalculatorMain.csx. This is the main entry point for the script pack.
+Script Libraries are normal scriptcs csx files, they support #load, #r, custom directives and require. One key constraint, it must have an "entry" level script which uses the convention [Name]Main.csx i.e. CalculatorMain.csx. This is the main entry point for the script pack.
 
 ## Packaging
-Script packs are packaged up as NuGet packages. scripts must be placed in the Content/scriptcs folder within the package. All files must be added explicitly to the nuspec. Any package dependencies should be added as for a normal package. The dependencies can be standard packages, packages containing traditional script packs, or other script based packages.
+Script Libraries are packaged up as NuGet packages. scripts must be placed in the Content/scriptcs folder within the package. All files must be added explicitly to the nuspec. Any package dependencies should be added as for a normal package. The dependencies can be standard packages, packages containing traditional script packs, or other script based packages.
 
-Below is an example NuSpec for the Caclulator pack. It contains 2 csx files as well as a dependency on the ScriptCs.Logger.ScriptPack package which is a standard script pack.
+Below is an example NuSpec for the Caclulator library. It contains 2 csx files as well as a dependency on the ScriptCs.Logger.ScriptPack package which is a standard script pack.
 
 ```xml
 <?xml version="1.0"?>
@@ -137,7 +137,7 @@ Below is an example NuSpec for the Caclulator pack. It contains 2 csx files as w
 ```
 
 ## Discovery / Loading
-Script packs will be loaded in two phases at runtime.
+Script Libraries will be loaded in two phases at runtime.
 
 1. Discovery and Composition - Scriptcs will look for a PackageScripts.csx file in the scriptcs_packages folder. If it does not find one, it will look for any packages that have a /Content/scriptcs folder and will automatically grab all the scripts. These scripts will be wrapped in outer classes per package (See Scoping and Containment) and placed in PackageScripts.csx. 
 
@@ -152,12 +152,12 @@ Script packs will be loaded in two phases at runtime.
 * No need for Require<T> as the script is already present.
 * Packs can depend on each other.
 
-One key constraint this introduces is that binary script packs cannot depend on scripted script packs. This might be able to be addressed in the future.
+One key constraint this introduces is that binary script packs cannot depend on Script Libraries. This might be able to be addressed in the future but this is TBD.
 
 ## Scoping / Containment
 One key challenge with this approach is it could make naming collisions likely. Also there is an issue of scoping. In the .NET proper world, namespaces would be a way to achieve this, but in Roslyn this is not a possibility as you can't have namespaces in script as they execute within an outer class.
 
-To remove collisions and introduce some form of containment, we will use an outer class. For each script pack, all of it's contents will automatically be wrapped in an outer class. The name for the class will be the name of the Main csx file minus "Main".
+To remove collisions and introduce some form of containment, we will use an outer class. For each script library, all of it's contents will automatically be wrapped in an outer class. The name for the class will be the name of the Main csx file minus "Main".
 
 Using the Calculator example the code will be embedded in a Calculator class.
 
@@ -184,7 +184,7 @@ public class Calculator : PackageScriptWrapper {
 `PackageScriptWrapper` is a base class for the wrapper. It's main purpose is to surface up a static `Require<T>` method which the script can use to get access to script packs.
 
 ### Lifting of directives and usings
-A challenge posed by this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it (using the processor). As we are wrapping the entire contents of the pack, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
+A challenge posed by this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it (using the processor). As we are wrapping the entire contents of the library, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
 
 The way this will be addressed is to walk through all package scripts and pass them through the pre-processor. As each script is processed it will be appended into a script in memory, while all the usings are saved. After all files are processed then the usings will be appended at the top of the file. 
 
