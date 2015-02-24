@@ -131,7 +131,6 @@ Below is an example NuSpec for the Caclulator library. It contains 2 csx files a
   </metadata>
   <files>
     <file src="CalculatorMain.csx" target="Content\scriptcs\CalculatorMain.csx" />
-    <file src="Multiply.csx" target="Content\scriptcs\Multiply.csx" />
   </files>
 </package>
 ```
