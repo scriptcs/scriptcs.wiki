@@ -27,7 +27,7 @@ Priya wants to implement a Calculator script pack. It offers functions like Add,
 She authors the following script:
 
 ```csharp
-//CalculatorPack.csx
+//CalculatorMain.csx
 public double Add(double a, double b) {
   ...
 }
@@ -52,7 +52,7 @@ She tests out her script by using #load in the REPL and it appears to work fine.
 \CalculatorPack
   \Content
     \scriptcs
-      CalculatorPack.csx
+      CalculatorMain.csx
 ```
 
 Next she creates ScriptCs.Calculator.nuspec for her package specifying the required package details, i.e. name: `ScriptCs.Calculator` , version: `0.1`, etc. Her package has no dependencies so all that is necessary is the top-level information.
@@ -76,7 +76,7 @@ Priya runs the "app" and is happy to see it compiles successfully and runs.
 ## Adding a library reference
 Priya realizes that she add some logging to her calculator:
 
-She goes to her nuspec and adds a reference to a the Logger script pack, `ScriptCs.Logger.ScriptPack` and its dependencies. Next she then updates her `CalculatorPack.csx` file using Require<T> to get the package:
+She goes to her nuspec and adds a reference to a the Logger script pack, `ScriptCs.Logger.ScriptPack` and its dependencies. Next she then updates her `CalculatorMain.csx` file using Require<T> to get the package:
 
 ```csharp
 Logger logger = Require<Logger>();
@@ -99,7 +99,7 @@ Next she reruns her test app and is happy to see the log entries showing up.
 
 # Design
 ## Authoring
-Scripted script packs are normal scriptcs csx files, they support #load, #r, custom directives and require. One key constraint, it must have an "entry" level script which uses the convention [Name]Pack.csx i.e. CalculatorPack.csx. This is the main entry point for the script pack.
+Scripted script packs are normal scriptcs csx files, they support #load, #r, custom directives and require. One key constraint, it must have an "entry" level script which uses the convention [Name]Main.csx i.e. CalculatorMain.csx. This is the main entry point for the script pack.
 
 ## Packaging
 Script packs are packaged up as NuGet packages. scripts must be placed in the Content/scriptcs folder within the package. All files must be added explicitly to the nuspec. Any package dependencies should be added as for a normal package. The dependencies can be standard packages, packages containing traditional script packs, or other script based packages.
@@ -122,36 +122,36 @@ Below is an example NuSpec for the Caclulator pack. It contains 2 csx files as w
     </dependencies>
   </metadata>
   <files>
-    <file src="CalculatorPack.csx" target="Content\scriptcs\CalculatorPack.csx" />
+    <file src="CalculatorMain.csx" target="Content\scriptcs\CalculatorMain.csx" />
     <file src="Multiply.csx" target="Content\scriptcs\Multiply.csx" />
   </files>
 </package>
 ```
 
 ## Discovery / Loading
-Script packs will be discovered during two phases.
+Script packs will be loaded in two phases at runtime.
 
-1. Package Installation - At install time scriptcs will look for any packages that have a /Content/scriptcs folder and will automatically grab all the scripts. These scripts will all be merged into a global scriptpacks.csx which will be placed into the packages folder.
+1. Discovery and Composition - Scriptcs will look for a PackageScripts.csx file in the scriptcs_packages folder. If it does not find one, it will look for any packages that have a /Content/scriptcs folder and will automatically grab all the scripts. These scripts will be wrapped in outer classes per package (See Scoping and Containment) and placed in PackageScripts.csx. 
 
-2. Script execution - At runtime scriptcs will look automatically merge scriptpacks.csx into the main file which is executes.
+2. Execution - At runtime scriptcs will look automatically merge PackageScripts.csx into the main file which is executes.
 
  This model provides several benefits:
 
 * Runtime execution should be fast.
- * File IO is minimized at runtime as the script packages have already been processed.
+ * File IO is minimized at runtime as once the script packages have been processed they will not need to get re-processed each time.
  * Roslyn does not have to be invoked additionally for each scripted pack.
 * They can be cached as they naturally work with the existing caching infra.
 * No need for Require<T> as the script is already present.
-* This also means packs can depend on each other.
+* Packs can depend on each other.
 
 One key constraint this introduces is that binary script packs cannot depend on scripted script packs. This might be able to be addressed in the future.
 
 ## Scoping / Containment
 One key challenge with this approach is it could make naming collisions likely. Also there is an issue of scoping. In the .NET proper world, namespaces would be a way to achieve this, but in Roslyn this is not a possibility as you can't have namespaces in script as they execute within an outer class.
 
-To remove collisions and introduce some form of containment, we will use an outer class. For each script pack, all of it's contents will automatically be wrapped in a pack class. The name for the class will be the Script pack name that was supplied in the entry csx minus "Pack".
+To remove collisions and introduce some form of containment, we will use an outer class. For each script pack, all of it's contents will automatically be wrapped in an outer class. The name for the class will be the name of the Main csx file minus "Main".
 
-Using the CalculatorPack example the code will be embedded in a Calculator class.
+Using the Calculator example the code will be embedded in a Calculator class.
 
 ```csharp
 public class Calculator : PackageScriptWrapper {
