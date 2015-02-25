@@ -57,7 +57,7 @@ public double Divide(double a, double b) {
 She tests out her script by using #load in the REPL and it appears to work fine. Now she is ready to package up her script so it can be shared. She creates the following simple folder structure. 
 
 ```
-\CalculatorPack
+\ScriptCs.Calculator
   \Content
     \scriptcs
       CalculatorMain.csx
@@ -138,15 +138,15 @@ Below is an example NuSpec for the Caclulator library. It contains 2 csx files a
 ## Discovery / Loading
 Script Libraries will be loaded in two phases at runtime.
 
-1. Discovery and Composition - Scriptcs will look for a PackageScripts.csx file in the scriptcs_packages folder. If it does not find one, it will look for any packages that have a /Content/scriptcs folder and will automatically grab all the scripts. These scripts will be wrapped in outer classes per package (See Scoping and Containment) and placed in PackageScripts.csx. 
+1. Discovery and Composition - Scriptcs will look for a `ScriptLibaries.csx` file in the `scriptcs_packages` folder. If it does not find one, it will look for any packages that have a `/Content/scriptcs` folder and will automatically grab all the scripts. These scripts will be wrapped in outer classes per package (See Scoping and Containment) and placed in `ScriptLibraries.csx`. 
 
-2. Execution - At runtime scriptcs will look automatically merge PackageScripts.csx into the main file which is executes.
+2. Execution - At runtime scriptcs will look automatically merge `ScriptLibraries.csx` into the main file which is executes.
 
  This model provides several benefits:
 
 * Runtime execution should be fast.
  * File IO is minimized at runtime as once the script packages have been processed they will not need to get re-processed each time.
- * Roslyn does not have to be invoked additionally for each scripted pack.
+ * Roslyn does not have to be invoked additionally for each scripted library.
 * They can be cached as they naturally work with the existing caching infra.
 * No need for Require<T> as the script is already present.
 * Packs can depend on each other.
@@ -161,7 +161,7 @@ To remove collisions and introduce some form of containment, we will use an oute
 Using the Calculator example the code will be embedded in a Calculator class.
 
 ```csharp
-public class Calculator : PackageScriptWrapper {
+public class Calculator : ScriptLibraryWrapper {
   public double Add(double a, double b) {
     ...
   }
@@ -180,13 +180,17 @@ public class Calculator : PackageScriptWrapper {
 }
 ```
 
-`PackageScriptWrapper` is a base class for the wrapper. It's main purpose is to surface up a static `Require<T>` method which the script can use to get access to script packs.
+`ScriptLibraryWrapper` is a base class for the wrapper. It's main purpose is to surface up a static `Require<T>` method which the script can use to get access to script packs.
 
 ### Lifting of directives and usings
 A challenge posed by this model of containment is around usings and directives. Currently in scriptcs we expect all usings and directives to be at the top of the file when we parse it (using the processor). As we are wrapping the entire contents of the library, this can pose a problem as the scripts will likely have usings and directives which will be contained within which will cause the file processor to fail.
 
 The way this will be addressed is to walk through all package scripts and pass them through the pre-processor. As each script is processed it will be appended into a script in memory, while all the usings are saved. After all files are processed then the usings will be appended at the top of the file. 
 
+## Extensibility / additional languages
+All ScriptLibrary functionality is implemented in the `ScriptLibraryComposer` and currently only supports C#. If one wants to extend the functionality, for example to allow FSharp module users to include Script Libraries authored as .fs files, then the module would need to register a custom composer. The composer exposes 2 methods, one which returns the composed ScriptLibrary filename and the other which creates wrapper classes and creates the ScriptLibrary file. 
 
- 
+This file is automatically loaded and its contents are appended to the end of the executing script which in this case would be written in F#. If the default append behavior is not acceptable for that language, then a custom 'ScriptExecutor' should be provided and the `InjectScriptLibraries` virtual method should be overridden with the appropriate logic.
+
+
 
