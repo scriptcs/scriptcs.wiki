@@ -190,7 +190,7 @@ The way this will be addressed is to walk through all package scripts and pass t
 ## Extensibility / additional languages
 All ScriptLibrary functionality is implemented in the `ScriptLibraryComposer` and currently only supports C#. If one wants to extend the functionality, for example to allow FSharp module users to include Script Libraries authored as .fs files, then the module would need to register a custom composer. The composer exposes 2 methods, one which returns the composed ScriptLibrary filename and the other which creates wrapper classes and creates the ScriptLibrary file. 
 
-This file is automatically loaded and its contents are appended to the end of the executing script which in this case would be written in F#. If the default append behavior is not acceptable for that language, then a custom 'ScriptExecutor' should be provided and the `InjectScriptLibraries` virtual method should be overridden with the appropriate logic.
+This file is automatically loaded and its contents are appended to the end of the executing script which in this case would be written in F#. If the default append behavior is not acceptable for that language, then a custom `ScriptExecutor` should be provided and the `InjectScriptLibraries` virtual method should be overridden with the appropriate logic.
 
 
 
