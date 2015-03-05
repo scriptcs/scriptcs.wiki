@@ -5,7 +5,7 @@ Welcome to the scriptcs wiki!
 - Installing scriptcs
 	- [Installing on Mac and Linux] (https://github.com/scriptcs/scriptcs/wiki/Installing-on-Mac-and-Linux)
 - Using scriptcs
-        - [[The command line]]
+        - [The command line](https://github.com/scriptcs/scriptcs/wiki/The-command-line)
 	- [Package installation](https://github.com/scriptcs/scriptcs/wiki/Package-installation)
 	- [Writing a script](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script)
 	- [Compiling (and caching) to a .dll](https://github.com/scriptcs/scriptcs/wiki/Compiling-%28and-caching%29-to-a-.dll)
