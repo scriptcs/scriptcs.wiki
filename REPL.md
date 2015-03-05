@@ -27,8 +27,8 @@ The scriptcs runtime will first try to resolve and load the assembly from the bi
 To reference other script files, you can use the [#load](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script#loading-referenced-scripts) directive. The path provided can be either absolute or relative.
 
 ```batchfile
-C:\\>scriptcs
-scriptcs (ctrl-c or blank to exit)
+C:\>scriptcs
+scriptcs (ctrl-c to exit or :help for help)
 
 > #load "MyFile.csx"
 > #load "C:/MyFile.csx"
@@ -39,7 +39,7 @@ scriptcs (ctrl-c or blank to exit)
 In the example below, we install the Newtonsoft.Json NuGet package and use it inside the scriptcs REPL.
 
 ```batchfile
-C:\\>scriptcs -install Newtonsoft.Json
+C:\>scriptcs -install Newtonsoft.Json
 INFO : Installing packages...
 Installing packages...
 Installed: Newtonsoft.Json
@@ -49,7 +49,7 @@ Creating scriptcs_packages.config...
 Added Newtonsoft.Json (v6.0.8, .NET 4.5) to scriptcs_packages.config
 Successfully updated scriptcs_packages.config.
 
-C:\\>scriptcs
+C:\>scriptcs
 scriptcs (ctrl-c to exit or :help for help)
 
 > using Newtonsoft.Json;
