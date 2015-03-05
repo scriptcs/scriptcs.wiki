@@ -41,17 +41,16 @@ In the example below, we install the Newtonsoft.Json NuGet package and use it in
 ```batchfile
 C:\\>scriptcs -install Newtonsoft.Json
 INFO : Installing packages...
-INFO : Installed: Newtonsoft.Json
-INFO : Installation completed successfully.
-INFO : Copying assemblies to bin folder...
-INFO : Copied: Newtonsoft.Json.dll.
-INFO : Restore completed successfully.
-Initiated saving packages into packages.config...
-Added Newtonsoft.Json, Version 5.0.5, .NET 4.5
-Packages.config successfully created!
+Installing packages...
+Installed: Newtonsoft.Json
+Package installation succeeded.
+Saving packages in scriptcs_packages.config...
+Creating scriptcs_packages.config...
+Added Newtonsoft.Json (v6.0.8, .NET 4.5) to scriptcs_packages.config
+Successfully updated scriptcs_packages.config.
 
 C:\\>scriptcs
-scriptcs (ctrl-c or blank to exit)
+scriptcs (ctrl-c to exit or :help for help)
 
 > using Newtonsoft.Json;
 > JsonConvert.SerializeObject(DateTime.Now);
