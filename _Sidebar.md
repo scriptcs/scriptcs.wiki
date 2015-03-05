@@ -6,6 +6,7 @@
 -  Install scriptcs
   - [[Installing on Mac and Linux]]
 -  Using scriptcs
+  - [[The command line]]
   - [[Package installation]]
   - [[Writing a script]]
   - [[Compiling (and caching) to a .dll ]]
