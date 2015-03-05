@@ -14,8 +14,8 @@ To exit, press `CTRL+C` at any time.
 To reference other assemblies, you can use the [#r](https://github.com/scriptcs/scriptcs/wiki/Writing-a-script#referencing-assemblies) directive.
 
 ```batchfile
-C:\\>scriptcs
-scriptcs (ctrl-c or blank to exit)
+C:\>scriptcs
+scriptcs (ctrl-c to exit or :help for help)
 
 > #r "MyAssembly.dll" 
 ```
