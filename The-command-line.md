@@ -8,8 +8,8 @@ For a list of the available options, type `scriptcs -help`.
 
 The exceptions to the above rule are:
 * `-ScriptName` (`-script`): This is positional and must be first in the list of options (that is, if you want to run a script). This has the benefit that the name of the script can be specified by itself, e.g. `scriptcs foo.csx`.
-* `-Install` (`-i`): This can take two parameters, a package name and a version, e.g. `scriptcs -Install ScriptCs.Adder 0.1.1`, which is shorthand for `scriptcs -Install ScriptCs.Adder -PackageVersion 0.1.1`.
-* All true/false switches: these are specified simply by their presence, e.g. `scriptcs -Debug`.
+* `-Install` (`-i`): As well as accepting a single parameter, a package name, this option can also take two parameters, a package name and a version, e.g. `scriptcs -Install ScriptCs.Adder 0.1.1`, which is shorthand for `scriptcs -Install ScriptCs.Adder -PackageVersion 0.1.1`.
+* All true/false switches: these can be specified without a parameter, e.g. `scriptcs -Debug`, which is shorthand for `scriptcs -Debug true`. If a true/false switch is not present, this is the same as passing `false` for the switch.
 
 ### Examples
 
