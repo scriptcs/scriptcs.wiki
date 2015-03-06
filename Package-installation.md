@@ -14,6 +14,8 @@ The `install` command will also create a `scriptcs_packages.config` file if you 
 
 		scriptcs -install ServiceStack
 
+ - `scriptcs -install {package name} {version}` will install a specific version of the package
+
  - if you want to install any prerelease packages, you have to include `-pre` switch
 
 	For example: 
