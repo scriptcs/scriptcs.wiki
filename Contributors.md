@@ -45,3 +45,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Jamie Humphries ([jamiehumphries](https://github.com/jamiehumphries))
  - Travis Illig ([tillig](https://github.com/tillig))
  - Matthew Baker ([mbaker-dev](https://github.com/mbaker-dev))
+ - Roman Kvasov ([radiy](https://github.com/radiy))
