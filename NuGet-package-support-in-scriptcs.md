@@ -46,5 +46,9 @@ As mentioned earlier, packages are installed into scripts using the `scriptcs -i
 ## Nuget package resolution / installation
 We rely on the NuGet.Core package by default to handle all our NuGet package resolution. We use it to query NuGet to get the packages that need to be installed and to do the actual installation.
 
+## Version conflicts / Assembly Redirects
+One problem we have seen customers get into the past is having their app packages conflict with the versions scriptcs itself uses, or having conflicts within Script Packs due to the depending on an older version of our `ScriptCs.Contracts` assembly.
+
+To mitigate this we have an [`AppDomainAssemblyResolver`](https://github.com/scriptcs/scriptcs/blob/dev/src/ScriptCs.Core/AppDomainAssemblyResolver.cs) which overrides resolution at the App Domain level and automatically redirects assembly request to the last version that is registered. This doesn't solve binary conflict problems, but does solve versioning problems.
 ## Extensiblity
 All the services we use in scriptcs to install packages are pluggable and rely on contracts for which the default is NuGet. This gives us the ability to support other providers like `Paket`.
