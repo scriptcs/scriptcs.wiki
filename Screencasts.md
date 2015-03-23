@@ -21,3 +21,7 @@ Introduction to scriptcs at Sydney .NET USer Group (SSW)
 * [scriptcs - C# na diecie](http://www.youtube.com/watch?v=d72N_ZyvlMA&noredirect=1) by Filip W [PL]
 
 Introduction to scriptcs at dotNetConfPL
+
+* [Developer Tools Screencast: ScriptCs](http://www.dotnetsurfers.com/blog/2015/03/21/developer-tools-screencast-8-scriptcs)
+
+Quick 5 minute intro to ScriptCS
