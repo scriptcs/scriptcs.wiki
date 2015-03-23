@@ -50,5 +50,7 @@ We rely on the NuGet.Core package by default to handle all our NuGet package res
 One problem we have seen customers get into the past is having their app packages conflict with the versions scriptcs itself uses, or having conflicts within Script Packs due to the depending on an older version of our `ScriptCs.Contracts` assembly.
 
 To mitigate this we have an [`AppDomainAssemblyResolver`](https://github.com/scriptcs/scriptcs/blob/dev/src/ScriptCs.Core/AppDomainAssemblyResolver.cs) which overrides resolution at the App Domain level and automatically redirects assembly requests at runtime to the last version that is registered with the resolver. This doesn't solve binary conflict problems, but does solve versioning problems.
+
+For example, let's assume a Script Pack (in a package) references `ScriptCs.Contracts` version 0.10, yet the person is running on ScriptCs version 0.13. At runtime when the Script Pack assembly requests for 0.10, it will get back 0.13 automatically.
 ## Extensiblity
 All the services we use in scriptcs to install packages are pluggable and rely on contracts for which the default is NuGet. This gives us the ability to support other providers like `Paket`.
