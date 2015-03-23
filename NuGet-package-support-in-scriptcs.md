@@ -39,6 +39,7 @@ As mentioned earlier, packages are installed into scripts using the `scriptcs -i
 
 * A user can supply a specific package i.e. `scriptcs -install Automapper` to have that package installed. scriptcs will automatically install that package and all its dependencies. It will then create a `scriptcs_packages.config` file if it does not exist.
 * If no package is supplied, then scriptcs will look for the local `scriptcs_packages.config` file and install all the packages within that file.
+* Users can pass the `-g` option to install packages globally.
 * Users can pass the `-pre` option in order to have scriptcs pull pre-release packages. By default it does not.
 * Users can supply a local `scriptcs_nuget.config` file to override package sources with additional sources like a local folder.
 
