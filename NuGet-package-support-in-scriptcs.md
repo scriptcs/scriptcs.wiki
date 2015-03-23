@@ -1,8 +1,8 @@
 # Overview
 scriptcs has integrated support for NuGet packages. The integration is used for the following use cases.
 
-* Using regular (non-scriptcs specific) NuGet packages within a script - NuGet is the standard mechanism for publishing OSS libraries. scriptcs users can install most NuGet packages and directly use them within their scripts by adding appropriate `using` statements.
-* Using Script Packs - Script Packs provide a more script-friendly wrapper around other NuGet packages, and remove the need for repetitive boilerplate coding. The addition of `using` statements and the instantiation of script-friendly types are all wrapped up in the `Require<T>` method. Script Packs are published as NuGet packages.
+* Using regular (non-scriptcs specific) NuGet packages within a script - NuGet is the standard mechanism for publishing OSS libraries. scriptcs users can install most NuGet packages and directly use them within their scripts.
+* Using Script Packs - Script Packs provide a more script-friendly wrapper around other NuGet packages, and remove the need for repetitive boilerplate coding. Script Packs are published as NuGet packages.
 * Using Script Libraries - Script Libraries allow sharing scripts for reuse by publishing them in a package.
 * Using Modules - Modules are an extensibility point in scriptcs that allows extend the scriptcs "runtime" itself.
 
