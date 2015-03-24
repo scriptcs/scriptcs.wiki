@@ -42,3 +42,10 @@ Replace `~/scriptcs` in the snippet with the location of the binaries. Close and
 ```bash
 scriptcs start.csx
 ```
+
+## Install with Homebrew (OSX)
+You can install using Homebrew
+
+```bash
+brew install scriptcs
+```
