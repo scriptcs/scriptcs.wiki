@@ -3,10 +3,6 @@
 
     `apm install atom-runner`
 
-* Install [C# highlighting](https://atom.io/packages/language-csharp)
-
-    `apm install language-csharp`
-
 * Associate csx files with scriptcs
 
     `atom`
