@@ -35,4 +35,4 @@
 
     (Mac) <kbd>Cmd+R</kbd>
 
-    (Windows) <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>, `Run` (select 'Runner: Run'), <kbd>Enter</kbd>
+    (Windows) <kbd>Alt</kbd>+<kbd>R</kbd>
