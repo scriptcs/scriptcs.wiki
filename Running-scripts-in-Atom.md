@@ -13,9 +13,9 @@
 
     <kbd>Enter</kbd>
 
-    ```
-    'runner':
-      'extensions':
+    ```cson
+    runner:
+      extensions:
         'csx': 'scriptcs'
     ```
 
