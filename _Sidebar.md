@@ -17,6 +17,8 @@
   - [[Script Pack overview | Script Packs]]
   - [[Script Packs master list]]
   - [[Authoring script packs]]
+- Script Libraries
+  - [[Script Library overview | script-libraries]] 
 - Modules
   - [[Module overview | Modules]]
 - Community
