@@ -16,6 +16,8 @@ Welcome to the scriptcs wiki!
        - [Script Packs overview] (https://github.com/scriptcs/scriptcs/wiki/Script-Packs)
        - [List of script packs](https://github.com/scriptcs/scriptcs/wiki/Script-Packs-master-list)
        - [Authoring script packs](https://github.com/scriptcs/scriptcs/wiki/Authoring-script-packs)
+- Script Libraries
+       - [[Script Library overview | script-libraries]] 
 - Modules
        - [Module overview](https://github.com/scriptcs/scriptcs/wiki/Modules)
 - Community
