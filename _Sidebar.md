@@ -1,8 +1,8 @@
-# Navigation
-
-[Wiki Home](https://github.com/scriptcs/scriptcs/wiki)
-
-***
+# Table of contents
+- [[Home]]
+  - [[Goals and Roadmap]]
+  - [[Contributors]]
+  - [[Who is using scriptcs]]
 -  Install scriptcs
   - [[Installing on Mac and Linux]]
 -  Using scriptcs
@@ -25,9 +25,3 @@
   - [[Community posts]]
   - [[Presentations & talks]]
   - [[Screencasts]]
-
-***
-
-- [[Goals and Roadmap]]
-- [[Contributors]]
-- [[Who is using scriptcs]]
