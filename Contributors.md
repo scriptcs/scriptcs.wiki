@@ -47,3 +47,4 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - Matthew Baker ([mbaker-dev](https://github.com/mbaker-dev))
  - Roman Kvasov ([radiy](https://github.com/radiy))
  - Scott Carr  ([scottcarr](https://github.com/scottcarr))
+ - Christopher Bennage  ([bennage](https://github.com/bennage))
