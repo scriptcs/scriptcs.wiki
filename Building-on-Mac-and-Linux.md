@@ -1,5 +1,3 @@
-_Currently this applies only to the dev branch until our next official release_
-
 scriptcs now works on Mono running on Windows, Mac or Linux!
 
 ## Building scriptcs from the command line
@@ -19,15 +17,6 @@ scriptcs now works on Mono running on Windows, Mac or Linux!
 * Enable package restore
 * Build the solution.
 
-## Installing scriptcs binaries
-
-* Download the latest scriptcs build from the scriptcs nightly [feed] ( https://www.myget.org/gallery/scriptcsnightly)
-* Go to the folder where the file was downloaded ie `cd ~/Downloads` on Mac
-* `mkdir scriptcs`
-* `cd scriptcs`
-* `tar -xf ../scriptcs*.nupkg`
-* Copy all the files in the `./tools/scriptcs` folder to your scriptcs installation folder. For example, to copy it to a new `scriptcs` folder in the root go `cp -rf ./tools/scriptcs ~`
-
 ## Running scriptcs from bash
 To run scriptcs you must use the mono command, i.e. `mono scriptcs.exe start.csx`. 
 
@@ -41,11 +30,4 @@ Replace `~/scriptcs` in the snippet with the location of the binaries. Close and
 
 ```bash
 scriptcs start.csx
-```
-
-## Install with Homebrew (OSX)
-You can install using Homebrew
-
-```bash
-brew install scriptcs
 ```
