@@ -7,7 +7,7 @@ Use [svm](https://github.com/scriptcs-contrib/svm/wiki/Installing-svm) or [Choco
 Use [svm](https://github.com/scriptcs-contrib/svm/wiki/Installing-svm) or [Homebrew](http://brew.sh/):
 
 ```bash
-$ brew install wget
+$ brew install scriptcs
 ```
 
 ### Linux
