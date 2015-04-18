@@ -3,8 +3,8 @@
   - [[Goals and Roadmap]]
   - [[Contributors]]
   - [[Who is using scriptcs]]
--  Install scriptcs
-  - [[Installing on Mac and Linux]]
+-  Build scriptcs
+  - [[Building on Mac and Linux]]
 -  Using scriptcs
   - [[The command line]]
   - [[Package installation]]
