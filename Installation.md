@@ -12,4 +12,4 @@ $ brew install scriptcs
 
 ### Linux
 
-Use [svm].
+Use [svm](https://github.com/scriptcs-contrib/svm/wiki/Installing-svm).
