@@ -33,7 +33,7 @@ Module for executing scripts stored as Gists by [ryanrousseau](https://github.co
    `scriptcs -install ScriptCs.Gist`
 
 ### ScriptCs.Paket
-Script Pack that provides management of Windows Azure resources via the Windows Azure Management Libraries by [filip](https://github.com/filipw)
+Allows you to replace Nuget with Paket for you scriptcs scenarios by [filipw](https://github.com/filipw)
 
  - [Project site](https://github.com/scriptcs-contrib/scriptcs-paket)
 
