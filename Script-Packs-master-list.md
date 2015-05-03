@@ -131,7 +131,7 @@ Script Pack that provides provides object dumper behaviour by [paulbouwer](https
    `scriptcs -install ScriptCs.ObjectDumper.ScriptPack`
 
 ### ScriptCs.Request
-A script pack which allows you to write very clean and declarative scripts performing HTTP requests without all the usual boilerplate code. Also supports implicit serialization of your classes using Json.NET. 
+A cross-platform script library (from v. 1.0.0 no longer script pack) which allows you to write very clean and declarative scripts performing HTTP requests without all the usual boilerplate code. Also supports implicit serialization of your classes using Json.NET. 
 By [martinobrink](https://github.com/martinobrink)
 
  - [Nuget link](http://nuget.org/packages/ScriptCs.Request/)
