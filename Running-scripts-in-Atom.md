@@ -33,6 +33,6 @@
 
 * Run script
 
-    (Mac) <kbd>Cmd+R</kbd>
+    (Mac) <kbd>Ctrl+R</kbd>
 
     (Windows) <kbd>Alt</kbd>+<kbd>R</kbd>
