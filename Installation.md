@@ -2,6 +2,10 @@
 
 Use [svm](https://github.com/scriptcs-contrib/svm/wiki/Installing-svm) or [Chocolatey](https://chocolatey.org/packages/ScriptCs)
 
+```cmd
+C:\> choco install scriptcs
+```
+
 ### Mac
 
 Use [svm](https://github.com/scriptcs-contrib/svm/wiki/Installing-svm) or [Homebrew](http://brew.sh/):
