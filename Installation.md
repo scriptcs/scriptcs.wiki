@@ -2,7 +2,7 @@
 
 Use [svm](https://github.com/scriptcs-contrib/svm/wiki/Installing-svm) or [Chocolatey](https://chocolatey.org/packages/ScriptCs)
 
-```cmd
+```dos
 C:\> choco install scriptcs
 ```
 
