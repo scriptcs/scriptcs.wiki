@@ -14,6 +14,8 @@
   - [[Debugging a script]]
   - [[REPL]]
   - [[Running scripts in Atom]]
+- REPL
+  - [[REPL Commands]]
 - Script Packs
   - [[Script Pack overview | Script Packs]]
   - [[Script Packs master list]]
