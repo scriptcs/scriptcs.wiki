@@ -214,7 +214,7 @@ Octokit.net Script Pack for ScriptCs by [alfhenrik](https://github.com/alfhenrik
  - [Nuget link](http://www.nuget.org/packages/ScriptCs.Octokit)
  - [Project site](https://github.com/alfhenrik/ScriptCs.Octokit)
 
-   `scriptcs -install ScriptCs.Octokit -pre`
+   `scriptcs -install ScriptCs.Octokit`
 
 ### ScriptCs.MPNSTester
 Script pack for testing Windows Phone 8 push notification channels, by [piccoloaiutante](https://github.com/piccoloaiutante)
