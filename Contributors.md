@@ -15,6 +15,7 @@ We would like to say big thanks to all the contributors to **scriptcs**!
  - David Pendray ([dpen2000](https://github.com/dpen2000))
  - Alexander Nyquist ([alexandernyquist](https://github.com/alexandernyquist))
  - Jonas Follesø ([follesoe](https://github.com/follesoe))
+ - AQNOUCH Mohammed ([maqnouch](https://github.com/maqnouch))
  - Khalid Abuhakmeh ([khalidabuhakmeh](https://github.com/khalidabuhakmeh))
  - Danielle Boldt ([Codatrix](https://github.com/Codatrix))
  - Denys Mentiei ([den-mentiei](https://github.com/den-mentiei))
