@@ -8,7 +8,8 @@ NuGet 3.x installs a packages.config file containing something like:
     <add key="automatic" value="True" />
   </packageRestore>
   <packageSources>
-    <add key="nuget.org" value="https://api.nuget.org/v3/index.json" protocolVersion="3" />
+    <add key="nuget.org" value="https://api.nuget.org/v3/index.json"
+        protocolVersion="3" />
   </packageSources>
   <activePackageSource>
     <add key="nuget.org" value="https://api.nuget.org/v3/index.json" />
@@ -29,7 +30,8 @@ As a workaround, you can add an extra package source for `nuget.org v2`, e.g.
     <add key="automatic" value="True" />
   </packageRestore>
   <packageSources>
-    <add key="nuget.org" value="https://api.nuget.org/v3/index.json" protocolVersion="3" />
+    <add key="nuget.org" value="https://api.nuget.org/v3/index.json"
+        protocolVersion="3" />
     <add key="nuget.org v2" value="https://www.nuget.org/api/v2/" />
   </packageSources>
   <activePackageSource>
