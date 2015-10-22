@@ -29,3 +29,5 @@
   - [[Community posts]]
   - [[Presentations & talks]]
   - [[Screencasts]]
+- Known Issues
+  - [[NuGet v3]]
