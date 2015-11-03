@@ -25,6 +25,7 @@
 - Modules
   - [[Module overview | Modules]]
   - [[Modules master list]]
+- [Hosting]
 - Community
   - [[Community posts]]
   - [[Presentations & talks]]
