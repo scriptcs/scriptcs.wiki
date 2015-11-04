@@ -1,0 +1,9 @@
+You can host scriptcs within your own custom applications / and components whether they are running on .NET or Mono.
+
+# Hosting sample
+You can download a simple example illustrating how to host scriptcs within a console app [here](https://github.com/glennblock/scriptcs-hosting-example).
+
+# Projects
+There are several projects which leverage scriptcs hosting in the box.
+* [scriptcs-rebus](https://github.com/scriptcs-contrib/scriptcs-rebus) uses the scriptcs [hosting layer](https://github.com/scriptcs-contrib/scriptcs-rebus/blob/master/src/ScriptCs.Rebus.Hosting/ScriptExecutor.cs) to allow executing scripts that are sent as message payloads. This post illustrates how [@madstt] (https://twitter.com/madstt) used the hosting library within the `ScriptCs.Rebus` package.
+* [Glimpse.ScriptCs](https://github.com/filipw/Glimpse.ScriptCs) uses the scriptcs [hosting layer] (https://github.com/filipw/Glimpse.ScriptCs/blob/master/Glimpse.ScriptCs/ScriptCsHost.cs) to execute scripts within Glimpse. This [post](http://www.strathweb.com/2013/10/extend-glimpse-fly-scriptcs-code-execution-tab-glimpse/) discusses the approach.
