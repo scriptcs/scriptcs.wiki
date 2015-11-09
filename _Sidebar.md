@@ -1,6 +1,7 @@
 # Table of contents
 - [[Home]]
   - [[Goals and Roadmap]]
+    - [[1.0]]
   - [[Contributors]]
   - [[Who is using scriptcs]]
   - [[Installation]]
