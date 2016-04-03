@@ -26,6 +26,14 @@ Note: Visual Studio "15" which was announced at [Build 2016](https://build.micro
 
 That's it, the breakpoint will be hit. You have all the goodness of VS, such as the Immediate Window, Add Watch to help you debugging.
 
+## Using :openvs with Visual Studio 2013 and 2015.
+
+scriptcs offers an out of the box solution for debugging and executing scripts with Visual Studio, using the `:openvs` REPL command. Typing `:openvs "[filename]"` from within the REPL will create a Visual Studio solution for you including all files and subdirectories in the same folder. It will then launch Visual Studio where you can execute the script script and debug. You can add breakpoints, watches etc.
+
+Below is a screenshot showing :openvs in action.
+
+![debugging](https://cloud.githubusercontent.com/assets/141124/14227600/34e25818-f8b6-11e5-9c04-3385d981efc7.png)
+
 ## Using Visual Studio "15" "Open Folder"
 
 The new Visual Studio "Open Folder" allows you to open a folder containing .csx files and quickly edit them (with full syntax highlighting and IntelliSense), you cannot debug a selected script with F5 out of the box. Luckily, there's a new Visual Studio Extension called [AnyScriptCs](https://github.com/hmemcpy/AnyScriptCs), which adds debugging support for .csx files to Visual Studio "15"!
