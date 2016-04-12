@@ -63,4 +63,7 @@ While developing a module, you will need to test it and may need to step through
 1. Set the module project to compile to the bin folder you just created and build it. You can also copy the module directly into the bin folder.
 1. In the parent folder i.e `Test` run `scriptcs -modules [name]` subsituting name for the name of the module that was specified in the `[Module]` attribute.
 1. Your module should load and execute. 
+
+# Sample Module
+[Here] (https://github.com/scriptcs-contrib/scriptcs-sample-module) is a sample module that you can clone to start playing with developing modules. The README contains full instructions to get it building and to test it out.
  
