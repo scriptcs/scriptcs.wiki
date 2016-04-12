@@ -63,6 +63,7 @@ While developing a module, you will need to test it and may need to step through
 1. Install the package globally: `scriptcs -install scriptcs.helloworldmodule -g -pre`
 1. Run scriptcs forcing the module to load: scriptcs -modules helloworld
 1. Check the output for the message "Hello World"
+1. To debug, and step through your module, open your module project in Visual Studio and set project options to launch scriptcs using `scriptcs -debug -modules helloworld`. You should then be able to put a break point on your module and debug it in scriptcs.
 
 # Sample Module
 [Here] (https://github.com/scriptcs-contrib/scriptcs-sample-module) is a sample module that you can clone to start playing with developing modules. The README contains full instructions to get it building and to test it out.
