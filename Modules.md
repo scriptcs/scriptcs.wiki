@@ -30,13 +30,13 @@ scriptcs start.csx -modules mymodule
 #Authoring 
 Here are the steps for authoring a module:
 
-* Create a new .NET 4.5 class library. Name it with the template ScriptCs.[ModuleName]Module i.e. `ScriptCs.MyModule`
+* Create a new .NET 4.5 class library. Name it with the template ScriptCs.[ModuleName]Module i.e. `ScriptCs.HelloWorldModule`
 * Add scriptcs packages
   * If you are going to derive from existing scriptcs services, add a NuGet reference to the `ScriptCs.Hosting' package.
   * Otherwise add a NuGet reference to the `ScriptCs.Contracts` package.
 * Add additional packages
   * If your module will depend on other nuget packages, you should add them as nuget references.
-* Create a new class for the module. Name it with the template [ModuleName]Module.
+* Create a new class for the module. Name it with the template `[ModuleName]Module`.
 * Add a `using ScriptCs;` to the class.
 * Implement the `IModule` interface.
 
@@ -58,11 +58,11 @@ public class HelloWorldModule : IModule
 # Testing and Debugging.
 While developing a module, you will need to test it and may need to step through and debug. To test your module follow these steps.
 
-1. Create a folder for running the test i.e. `Test`
-1. Add a bin folder underneath i.e. `Test/bin`
-1. Set the module project to compile to the bin folder you just created and build it. You can also copy the module directly into the bin folder.
-1. In the parent folder i.e `Test` run `scriptcs -modules [name]` subsituting name for the name of the module that was specified in the `[Module]` attribute.
-1. Your module should load and execute. 
+1. Create a NuGet package for your module i.e. `nuget pack -version 0.1.0-alpha`
+1. In VS edit your Nuget package sources and add the folder where the package lives, or use a `NuGet.config` in the folder where your csx file lives.
+1. Install the package globally: `scriptcs -install scriptcs.helloworldmodule -g -pre`
+1. Run scriptcs forcing the module to load: scriptcs -modules helloworld
+1. Check the output for the message "Hello World"
 
 # Sample Module
 [Here] (https://github.com/scriptcs-contrib/scriptcs-sample-module) is a sample module that you can clone to start playing with developing modules. The README contains full instructions to get it building and to test it out.
