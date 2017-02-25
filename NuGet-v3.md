@@ -41,6 +41,12 @@ As a workaround, you can add an extra package source for `nuget.org v2`, e.g.
 </configuration>
 ```
 
+You can also do this via the NuGet CLI:
+
+```
+nuget sources add -Name "nuget.org v2" -Source "https://www.nuget.org/api/v2/"
+```
+
 Alternatively you could add a file to your working directory named `scriptcs_nuget.config`, containing:
 
 ```xml
