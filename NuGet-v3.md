@@ -1,4 +1,4 @@
-NuGet 3.x installs a packages.config file containing something like:
+NuGet 3.x installs a NuGet.config file containing something like:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
