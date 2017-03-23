@@ -73,7 +73,7 @@ This allows you to use yours or third-party compiled .NET assemblies within your
 * `System`, `System.Collections.Generic`, `System.Linq`, `System.Text`, `System.Threading.Tasks` namespaces are referenced by default - explicit `using` statements for this namespaces aren't needed.
 * it's not needed to manually reference NuGet packages - they will be loaded automatically (don't forget to `scriptcs -install`).
 
-`#r` is not a `scriptcs` invention, but rather a C# REPL standard. As a consequence of this, if you have Roslyn CTP installed and you use C# Interactive Window, you can copy paste you CSX file there and the `#r` directive will be correctly recognized.
+`#r` is not a `scriptcs` invention, but rather a C# REPL standard. As a consequence of this, if you have Roslyn CTP installed and you use C# Interactive Window, you can copy paste your CSX file there and the `#r` directive will be correctly recognized.
 
 ## Passing arguments to a script
 
