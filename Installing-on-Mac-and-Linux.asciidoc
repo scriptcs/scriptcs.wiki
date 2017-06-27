@@ -1,0 +1,3 @@
+Since this is linked from Google, I'll add this redirect:
+
+https://github.com/scriptcs/scriptcs/wiki/Building-on-Mac-and-Linux
