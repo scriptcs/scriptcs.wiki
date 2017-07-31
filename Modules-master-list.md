@@ -37,3 +37,8 @@ Allows you to replace Nuget with Paket for you scriptcs scenarios by [filipw](ht
 
  - [Project site](https://github.com/scriptcs-contrib/scriptcs-paket)
 
+### ScriptCs.CompileOnlyOption
+Allows you to compile a script without executing it, by [vladislav-karamfilov](https://github.com/vladislav-karamfilov)
+
+ - [Project site](https://github.com/vladislav-karamfilov/scriptcs-compile-only-option)
+
