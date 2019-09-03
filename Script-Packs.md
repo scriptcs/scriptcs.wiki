@@ -6,7 +6,7 @@ Script Packs allow you to bootstrap the environment for new scripts, further red
 1. Provide a more script friendly API for working with a framework.
 1. Can inject assembly references into the consuming script.
 1. Can inject using statements for common namespaces.
-1. Can can bring other NuGet package references.
+1. Can bring other NuGet package references.
 1. Can remove the need for boilerplate code by setting up the environment for you, like initializing an a web host.
 1. Can depend on services provided by other NuGet packages.
 1. Can depend on each other.
