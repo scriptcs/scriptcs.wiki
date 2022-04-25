@@ -1,0 +1,2 @@
+netcoreapp3.1
+[Appendix_3_TWDB_GWDB_datadictionary (4) (2).xls](https://github.com/scriptcs/scriptcs/files/8553606/Appendix_3_TWDB_GWDB_datadictionary.4.2.xls)
